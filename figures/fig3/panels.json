@@ -1,0 +1,62 @@
+{
+  "figure": "fig3",
+  "script": "scripts/results/make_fig_3.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig3 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "imsc-sfc_target.png",
+      "panel": "b",
+      "description": "S-F coupling of each pixel"
+    },
+    {
+      "file": "imsc-split_halfA.png",
+      "panel": "c",
+      "description": "S-F coupling map of half A (example split)"
+    },
+    {
+      "file": "imsc-split_halfB.png",
+      "panel": "c",
+      "description": "S-F coupling map of half B (example split)"
+    },
+    {
+      "file": "scatter-sfc_split_half_scatter.png",
+      "panel": "c",
+      "description": "Half A against half B, per pixel"
+    },
+    {
+      "file": "imsc-sfc_loso_heldout_mouse.png",
+      "panel": "d",
+      "description": "S-F coupling map of the held-out mouse"
+    },
+    {
+      "file": "imsc-sfc_loso_other13.png",
+      "panel": "d",
+      "description": "S-F coupling map of the other 13 mice (example held-out mouse)"
+    },
+    {
+      "file": "scatter-sfc_loso_example_scatter.png",
+      "panel": "d",
+      "description": "Held-out mouse against the other 13 mice, per pixel"
+    },
+    {
+      "file": "bars-sfc_pearson_comparison.png",
+      "panel": "e",
+      "description": "Pearson r between maps: split halves and leave-one-mouse-out"
+    },
+    {
+      "file": "bars-linear_fit_r_squared_layers.png",
+      "panel": "f",
+      "description": "Goodness of fit across the three lines"
+    },
+    {
+      "file": "imsc-sfc_target_cux.png",
+      "panel": "g",
+      "description": "S-F coupling map, Cux2 line"
+    },
+    {
+      "file": "imsc-sfc_target_rbp.png",
+      "panel": "g",
+      "description": "S-F coupling map, Rbp4 line"
+    }
+  ]
+}

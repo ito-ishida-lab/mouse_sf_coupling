@@ -1,0 +1,32 @@
+{
+  "figure": "sfig5",
+  "script": "scripts/results/make_sfig_5.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig5 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "fig-fig4_sample_coverage.png",
+      "panel": "a",
+      "description": "Coverage: one row per dataset, one column per area"
+    },
+    {
+      "file": "fig-fig4_loro_boot.png",
+      "panel": "b",
+      "description": "Omission: per dataset, the range over single-area omissions and the bootstrap"
+    },
+    {
+      "file": "fig-fig4_genes_original_r2_adjusted.png",
+      "panel": "c",
+      "description": "Individual genes (as Fig. 4h): -log10 p against sign(r) x |adjusted R2| (the axis is labelled R2, as in the article)"
+    },
+    {
+      "file": "fig-fig4_genes_spatial_r2_adjusted.png",
+      "panel": "d",
+      "description": "Individual genes: -log10 spatial p against sign(r) x |adjusted R2| (the axis is labelled R2, as in the article)"
+    },
+    {
+      "file": "fig-fig4_genes_p_compare.png",
+      "panel": "e",
+      "description": "Original against spatial p, one point per gene"
+    }
+  ]
+}

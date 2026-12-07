@@ -1,0 +1,33 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/shared/cortex_areas.mat",
+  "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+  "created": "2026-11-16T18:25:04+09:00",
+  "producer": {
+    "script": "scripts/process/export_connectivity.m",
+    "hash": "sha256:c7b250b5cf5e313fdb498b7efd403c0aab9b535184be5840fd752c884bb6ebf7",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Cortical pixels and Allen areas of the SC and FC matrices",
+    "legend": {
+      "ipind": "pixel of each matrix row and of the first 2,712 columns (linear index, 114 x 114; draw with rot90(map,-1))",
+      "cpind": "pixel of the last 2,708 columns",
+      "ipbar": "area (1-26) of each ipind pixel",
+      "cpbar": "area (1-26) of each cpind pixel",
+      "area_name": "Allen acronym of areas 1-26",
+      "area_color": "RGB colour of areas 1-26 (Fig. 2b)",
+      "area_map": "area map of the 114 x 114 frame (its size sets the frame of ipind and cpind)",
+      "edge_map": "area borders"
+    }
+  }
+}

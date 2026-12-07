@@ -1,0 +1,29 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig2/fig2d_split_half_r2.csv",
+  "hash": "sha256:b76a3ce44d534c20a0fe34e32f613af22701141a60deb5794868b50c326ccd4e",
+  "created": "2026-11-19T14:38:53+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_2.m",
+    "hash": "sha256:4f3bf427dfc008bbf720fa4b1a9fcb4c3842617b1e6a3975dcf5a9e9863edbd4",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_cv_forward.mat",
+      "hash": "sha256:8b5a8ae6faed39469ce472958d098d79cf6ba51856e61fd4e4cb9ccc4bb7e7db",
+      "made_by": "scripts/process/cal_sc_fc_cv_forward.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 2d: split-half R2 of FC = a + b*log10(SC), fitted on one half's mean FC (7 mice) and scored on the other half's (20 partitions of configs/split_half_partitions.csv, both directions); each mouse's FC the mean of its two scans, missing FC set to 0, no z-score",
+    "legend": {
+      "partition": "partition (row of configs/split_half_partitions.csv)",
+      "fitted_half": "the half fitted (A or B); the other is scored",
+      "r2_raw": "1 - SSE/SST (signed) on the scored half's mean FC, raw signal",
+      "r2_corrected": "the same for the corrected signal"
+    }
+  }
+}

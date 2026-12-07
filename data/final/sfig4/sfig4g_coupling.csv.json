@@ -1,0 +1,34 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig4/sfig4g_coupling.csv",
+  "hash": "sha256:328fc35c20fd716f3bd9c6744f9e2e5fb2bb98d019a406930886b31ce516ecab",
+  "created": "2026-11-16T18:28:33+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_4.m",
+    "hash": "sha256:c410711fd1ce92b6efaaef28406a719a8c37f2a6f1cd4cc5242baae29b38c0d6",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_spm.mat",
+      "hash": "sha256:f64549907de330c5f35063d4b05c39f8d2860f76e59abb6b1c108f216057cf5a",
+      "made_by": "scripts/process/cal_sfc_full_vs_res.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S4g: target S-F coupling of the 5,420 pixels from the group FC, full and movement-free (the panel prints their Pearson r)",
+    "legend": {
+      "pixel": "linear index (ipind, then cpind)",
+      "area_index": "area (1-26), the colour of each point",
+      "coupling_full": "1 - S-F distance, full FC",
+      "coupling_residual": "1 - S-F distance, residual FC"
+    }
+  }
+}

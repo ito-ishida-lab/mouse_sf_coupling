@@ -1,0 +1,42 @@
+{
+  "figure": "fig5",
+  "script": "scripts/results/make_fig_5.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig5 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "montage-cell_class_top3.png",
+      "panel": "c",
+      "description": "Example cell-type maps: three classes (Zhuang atlas)"
+    },
+    {
+      "file": "montage-cell_neurotransmitter_top3.png",
+      "panel": "c",
+      "description": "Example cell-type maps: three neurotransmitter types (Zhuang atlas)"
+    },
+    {
+      "file": "montage-cell_subclass_top3.png",
+      "panel": "c",
+      "description": "Example cell-type maps: three subclasses (Zhuang atlas)"
+    },
+    {
+      "file": "cell_type_corr_spatial_p.png",
+      "panel": "d",
+      "description": "S-F coupling against each cell-type map: the top 30, with the spatial p beside each bar"
+    },
+    {
+      "file": "cell_type_ridge_prediction.png",
+      "panel": "e",
+      "description": "Ridge model from all cell-type maps: held-out prediction of S-F coupling (leave one area out), z-scored"
+    },
+    {
+      "file": "cell_type_ridge_weights.png",
+      "panel": "e",
+      "description": "Ridge model refitted on all pixels: weight of each cell type, sorted"
+    },
+    {
+      "file": "cell_type_y.png",
+      "panel": "e",
+      "description": "Ridge model: S-F coupling, z-scored (the map it predicts)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "figure": "sfig3",
+  "script": "scripts/results/make_sfig_3.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig3 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "montage-fc_sc_diff_target_individual.png",
+      "panel": "a",
+      "description": "Each mouse's S-F coupling map"
+    },
+    {
+      "file": "imsc-fc_sc_diff_source.png",
+      "panel": "c",
+      "description": "Source S-F coupling, Camk2 line"
+    },
+    {
+      "file": "imsc-fc_sc_diff_source_cux.png",
+      "panel": "c",
+      "description": "Source S-F coupling, Cux2 line"
+    },
+    {
+      "file": "imsc-fc_sc_diff_source_rbp.png",
+      "panel": "c",
+      "description": "Source S-F coupling, Rbp4 line"
+    },
+    {
+      "file": "imsc-fc_sc_diff_target.png",
+      "panel": "c",
+      "description": "Target S-F coupling, Camk2 line"
+    },
+    {
+      "file": "imsc-fc_sc_diff_target_cux.png",
+      "panel": "c",
+      "description": "Target S-F coupling, Cux2 line"
+    },
+    {
+      "file": "imsc-fc_sc_diff_target_rbp.png",
+      "panel": "c",
+      "description": "Target S-F coupling, Rbp4 line"
+    },
+    {
+      "file": "mat-pearson_sfd_target_camk_cux_rbp.png",
+      "panel": "d",
+      "description": "Pearson r between the three lines' target maps"
+    }
+  ]
+}

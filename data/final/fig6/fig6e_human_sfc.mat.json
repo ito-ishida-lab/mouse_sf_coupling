@@ -1,0 +1,31 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig6/fig6e_human_sfc.mat",
+  "hash": "sha256:1bc9c6f34a709c7f16e3f04947fc7c57e321e321aebe0cb27474dd3fe7fe6219",
+  "created": "2026-11-16T18:32:04+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_6.m",
+    "hash": "sha256:9bfbd02ec6c09d704da169e82118481bad98978545a63c7d02e3596e6ef4d0d9",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments and in the text of manuscript cross-references, and it no longer writes fig6e_surface.mat, an alternative view of Fig. 6e that the article does not show; what it writes to the other files is as run (checked by running it, 2026-12-07)"
+  },
+  "inputs": [
+    {
+      "path": "data/raw/TransBrain_Human_127atlas_2mm_symmetry.nii.gz",
+      "hash": "sha256:2097ea63effde331c1385e55fd7b2e331745918e5fc7b5bff0223a911f4a630d"
+    },
+    {
+      "path": "data/raw/Human_SFC_r2.csv",
+      "hash": "sha256:e97d9a273e7277127aa529d8ec092252288cba2e091c340e3746084031faf988"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 6e: regional S-F R2 of the human cortex (Collins et al., 2024, re-parcelled to the TransBrain human atlas)",
+    "legend": {
+      "atlas": "label volume of the TransBrain human atlas (2 mm, MNI152, symmetric); the panel draws the isosurface of atlas > 0, each vertex in the colour of its parcel's S-F R2",
+      "parcel_r2": "S-F R2 of parcels 1-105 (the voxels of label j take parcel_r2(j); other labels have none)",
+      "parcel_name": "name of each parcel"
+    }
+  }
+}

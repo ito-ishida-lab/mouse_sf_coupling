@@ -1,0 +1,19 @@
+The data files (data/) and the figure panels (figures/) in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Ito-Ishida-lab
+
+Please cite the article and the Zenodo record (see CITATION.cff and README.md).
+
+Some files derive from third-party data, which keep their own terms and should be
+credited as well: the structural connectivity from the Allen Mouse Brain Connectivity
+Atlas (Allen Institute for Brain Science; Oh et al., 2014) through the voxel model of
+Knox et al. (2018); area labels and the topview from the Allen Mouse Brain Common
+Coordinate Framework v3 (Wang et al., 2020); and the cortical properties, cell-type
+maps and human data compared in Figs. 4-6, whose sources are listed in
+data/sources.csv.
+
+The code is licensed separately under the MIT License (LICENSE); the bundled libraries
+in external/ under their own licences (external/README.md).

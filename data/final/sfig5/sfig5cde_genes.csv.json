@@ -1,0 +1,37 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig5/sfig5cde_genes.csv",
+  "hash": "sha256:758fb30fa70b5bdeece8b6ec90e97b780a4461399ef7006acd9edad388e0da41",
+  "created": "2026-11-16T18:33:29+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_5.m",
+    "hash": "sha256:f90fa230425637dd4bcc85eb792a86b4fecc43679f72c1618dbef4eb0d341631",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/fig4/fig4h_genes.csv",
+      "hash": "sha256:8bf8668bf1c997701206dba8401ecaee811b9f708b6754043e507c6189dfa035",
+      "made_by": "scripts/process/export_fig_4.m"
+    },
+    {
+      "path": "data/final/table_s2_gene_associations.xlsx",
+      "hash": "sha256:f6632342d47214d8564ac06c44d3db7eb4f02635c65edf9e89c9aaa05126ac08",
+      "made_by": "scripts/process/export_table_s2.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S5c-e: each of the 1,055 genes of Fig. 4h with its uncorrected and spatial p",
+    "legend": {
+      "symbol": "gene symbol",
+      "r": "Spearman r of Fig. 4h (areas with a value); its sign colours e",
+      "x": "sign(r) * ordinary R2 (c and d plot sign(r) * |adjusted R2| from data/final/fig4/fig4h_genes.csv, as published)",
+      "p": "uncorrected p (y of c: -log10 p; x of e)",
+      "p_spatial": "spatial p of r (y of d and e: -log10 p)",
+      "fdr": "q < 0.05 in Fig. 4h (red in c-d, coloured in e)",
+      "named": "named in the Results and labelled in e"
+    }
+  }
+}

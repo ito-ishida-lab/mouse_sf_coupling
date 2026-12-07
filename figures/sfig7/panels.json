@@ -1,0 +1,66 @@
+{
+  "figure": "sfig7",
+  "script": "scripts/results/make_sfig_7.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig7 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "imsc-fc_sc_regress_r2.png",
+      "panel": "a",
+      "description": "S-F R2 map, SC alone"
+    },
+    {
+      "file": "scatter-sf_r2_vs_sf_dist.png",
+      "panel": "b",
+      "description": "S-F R2 against S-F coupling, per pixel"
+    },
+    {
+      "file": "mat-communicability.png",
+      "panel": "c",
+      "description": "Communicability matrix, from SC",
+      "needs": [
+        "data/final/sfig7/sfig7c_features.mat"
+      ]
+    },
+    {
+      "file": "mat-euclidean_distance.png",
+      "panel": "c",
+      "description": "Euclidean distance matrix",
+      "needs": [
+        "data/final/sfig7/sfig7c_features.mat"
+      ]
+    },
+    {
+      "file": "mat-path_length.png",
+      "panel": "c",
+      "description": "Path length matrix, from SC",
+      "needs": [
+        "data/final/sfig7/sfig7c_features.mat"
+      ]
+    },
+    {
+      "file": "scatter-sc_vs_fc_global_base_model.png",
+      "panel": "d",
+      "description": "Global model: FC predicted by SC alone against observed FC"
+    },
+    {
+      "file": "scatter-sc_vs_fc_global_full_model.png",
+      "panel": "d",
+      "description": "Global model: FC predicted by SC with distance, path length and communicability against observed FC"
+    },
+    {
+      "file": "imsc-fc_sc_regress_r2_full_model.png",
+      "panel": "e",
+      "description": "S-F R2 map, augmented model"
+    },
+    {
+      "file": "imsc-fc_sc_regress_r2_panel_e.png",
+      "panel": "e",
+      "description": "S-F R2 map, SC alone, at the colour range of the augmented map"
+    },
+    {
+      "file": "imsc-fc_sc_regress_r2_full_model_incremental.png",
+      "panel": "f",
+      "description": "Gain in S-F R2 of the augmented model over SC alone"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "figure": "fig4",
+  "script": "scripts/results/make_fig_4.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig4 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "scatter-scfc_dist_vs_t1t2w.png",
+      "panel": "a",
+      "description": "S-F coupling against T1w/T2w ratio, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_oligo_density.png",
+      "panel": "b",
+      "description": "S-F coupling against oligodendrocyte density, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_ext_inhib_ratio.png",
+      "panel": "c",
+      "description": "S-F coupling against excitatory to inhibitory neuron ratio, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_PSD95_intensity.png",
+      "panel": "d",
+      "description": "S-F coupling against PSD95 intensity, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_SAP102_density.png",
+      "panel": "e",
+      "description": "S-F coupling against SAP102 density, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_hierarchy_score_cciter.png",
+      "panel": "f",
+      "description": "S-F coupling against hierarchy score, per area"
+    },
+    {
+      "file": "scatter-scfc_dist_vs_brain_gene_pc1.png",
+      "panel": "g",
+      "description": "S-F coupling against first principal component of gene expression, per area"
+    },
+    {
+      "file": "fig-scfc_dist_vs_genes_volcano_r2_adjusted.png",
+      "panel": "h",
+      "description": "Individual genes: -log10 p against sign(r) x |adjusted R2| (the axis is labelled R2, as in the article); q < 0.05 in red, labelled"
+    }
+  ]
+}

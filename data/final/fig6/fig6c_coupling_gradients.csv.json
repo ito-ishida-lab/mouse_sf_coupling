@@ -1,0 +1,40 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig6/fig6c_coupling_gradients.csv",
+  "hash": "sha256:b3c93a01e77542d45442ef6522b66acc22cb53b7b8665c196a6ddf25f0a6422c",
+  "created": "2026-11-16T18:31:53+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_6.m",
+    "hash": "sha256:9bfbd02ec6c09d704da169e82118481bad98978545a63c7d02e3596e6ef4d0d9",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments and in the text of manuscript cross-references, and it no longer writes fig6e_surface.mat, an alternative view of Fig. 6e that the article does not show; what it writes to the other files is as run (checked by running it, 2026-12-07)"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_rs.mat",
+      "hash": "sha256:5360fa3c92efc79a1a3ee58152fdc6f2460385cf5dddafd03b785977b075d620",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+      "made_by": "scripts/process/export_connectivity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 6c: S-F coupling and Gradients 1-2 of the 2,712 imaged target pixels",
+    "legend": {
+      "pixel": "linear index (cortex_areas.mat ipind)",
+      "area_index": "area (1-26); the scatter colours each by area_color of cortex_areas.mat",
+      "sf_coupling": "S-F coupling (1 - target_dist), the x of both scatters",
+      "gradient1": "Gradient 1 (y, left)",
+      "gradient2": "Gradient 2 (y, right)"
+    }
+  }
+}

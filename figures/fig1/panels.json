@@ -1,0 +1,42 @@
+{
+  "figure": "fig1",
+  "script": "scripts/results/make_fig_1.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig1 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "imsc-modelprid_topview_experiment_100141599_right.png",
+      "panel": "a",
+      "description": "Knox-model projection density of Allen connectivity experiment 100141599, on the dorsal topview"
+    },
+    {
+      "file": "imsc-modelprid_topview_experiment_100142655_right.png",
+      "panel": "a",
+      "description": "Knox-model projection density of Allen connectivity experiment 100142655, on the dorsal topview"
+    },
+    {
+      "file": "ts-exp_ts_bef_aft_10min.png",
+      "panel": "c",
+      "description": "Raw and corrected dF/F at the example ROI, 10 min"
+    },
+    {
+      "file": "ts-exp_ts_bef_aft_1min.png",
+      "panel": "c",
+      "description": "Raw and corrected dF/F at the example ROI, 1-min excerpt"
+    },
+    {
+      "file": "imsc-example_fc_db5.png",
+      "panel": "d",
+      "description": "Seed FC map, raw signal (mean of 28 sessions; seed marked)"
+    },
+    {
+      "file": "imsc-example_fc_df5.png",
+      "panel": "d",
+      "description": "Seed FC map, corrected signal (mean of 28 sessions; seed marked)"
+    },
+    {
+      "file": "lines-fc_split_half_correlation_db_vs_df.png",
+      "panel": "e",
+      "description": "Split-half correlation of the FC matrix across mice, raw and corrected signal"
+    }
+  ]
+}

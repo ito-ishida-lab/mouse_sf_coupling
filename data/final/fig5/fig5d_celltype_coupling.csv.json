@@ -1,0 +1,38 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig5/fig5d_celltype_coupling.csv",
+  "hash": "sha256:85ea88c493224c4e9b5fc2822205a6dd65abac203c92107642c0e56c586a261f",
+  "created": "2026-11-20T22:59:46+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_5.m",
+    "hash": "sha256:d77bc0284a21c677c2d61d367826f4b2b3fbe421fb31f7b86ab8ede9e3bf7a19",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/celltype_coupling.csv",
+      "hash": "sha256:535617084cf3505dca882f30d4bbd880e3d4ee715323c570ea61ad45168661a2",
+      "made_by": "scripts/process/cal_celltype_coupling.m"
+    },
+    {
+      "path": "data/interim/celltype_maps.mat",
+      "hash": "sha256:d9bb3364e4d1b22eaea31d2e7fd396a63ee737cad699f6c17669a108bee1133b",
+      "made_by": "scripts/process/cal_celltype_maps.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 5d: association of S-F coupling with each of the 109 cell-type maps (Zhuang, 'sum', mirrored onto the imaged hemisphere) over the 2712 imaged target pixels",
+    "legend": {
+      "level": "class, subclass or neurotransmitter (bar colour)",
+      "label": "cell type",
+      "n_pixels": "pixels scored",
+      "pearson_r": "Pearson r with S-F coupling (the bar is |r|)",
+      "spearman_r": "Spearman r, for reference",
+      "p_spatial": "two-sided spatial p of the Pearson r: 20,000 Moran spectral surrogates of the coupling map (published ipsilateral basis, seed 1234), (1 + #{|null r| >= |r|}) / 20,001",
+      "q_spatial": "Benjamini-Hochberg q of p_spatial over the maps, capped at 1",
+      "rank_abs_r": "rank by |r| (the panel draws ranks 1-30)"
+    }
+  }
+}

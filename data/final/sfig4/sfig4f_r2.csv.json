@@ -1,0 +1,35 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig4/sfig4f_r2.csv",
+  "hash": "sha256:dd0e3bdb169a12839c443a993c2b0f51885d284c50bc0eb48e8c9bb9f59d9a05",
+  "created": "2026-11-16T18:28:33+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_4.m",
+    "hash": "sha256:c410711fd1ce92b6efaaef28406a719a8c37f2a6f1cd4cc5242baae29b38c0d6",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_spm.mat",
+      "hash": "sha256:f64549907de330c5f35063d4b05c39f8d2860f76e59abb6b1c108f216057cf5a",
+      "made_by": "scripts/process/cal_sfc_full_vs_res.m"
+    },
+    {
+      "path": "data/interim/fcmat_spm.mat",
+      "hash": "sha256:f33f24c91dc81a1dfbc774e8c207567fcf21c6474070ff8f232523f6c5e2ac48",
+      "made_by": "scripts/process/make_fc_movement.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S4f: each session's R2 of the linear fit of its FC on log10 SC, full and movement-free",
+    "legend": {
+      "scan": "session (mouse-trial)",
+      "r2_full": "adjusted R2, full FC (since 2026-11-12; the published panel drew the ordinary R2)",
+      "r2_residual": "adjusted R2, residual FC",
+      "n_full": "connections in the fit, full FC",
+      "n_residual": "connections in the fit, residual FC"
+    }
+  }
+}

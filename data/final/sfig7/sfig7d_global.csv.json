@@ -1,0 +1,39 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig7/sfig7d_global.csv",
+  "hash": "sha256:6bccaa5e228a9aa31c6752ec7437835e7ac7abe1c0361f6a8c0798c6b36e557e",
+  "created": "2026-11-18T14:55:49+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_7.m",
+    "hash": "sha256:a83f21b903028291804abc19d9b6990a80eb4875525daace7162fbc9442e515f",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/fcmat.mat",
+      "hash": "sha256:b9e0d5086507af34152901f22c5d2b46337705530914e52226d3fa41b66b57b3",
+      "made_by": "scripts/process/make_fc.m"
+    },
+    {
+      "path": "data/interim/scmat.mat",
+      "hash": "sha256:6d736597f7e3842804b98d5e8d028f7bc8fc8ba55cb8b811eb669d9063676209",
+      "made_by": "scripts/process/make_sc.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S7d: the 5,000 connections of Fig. 2c: observed FC and the FC predicted by SC alone and by SC with distance, path length and communicability (missing values set to 0 as the old script; fitted on all connections)",
+    "legend": {
+      "idx": "linear index into the 2,712 x 5,420 matrices",
+      "fc": "group FC (x)",
+      "predicted_sc_only": "prediction of the SC-only model (y, left)",
+      "predicted_sc_augmented": "prediction of the augmented model (y, right)"
+    }
+  }
+}

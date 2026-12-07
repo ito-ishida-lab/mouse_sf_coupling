@@ -1,0 +1,40 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig6/sfig6c_coupling_sc_gradients.csv",
+  "hash": "sha256:7332582fc90b6234fe7ecb7c8763ec0a071c7bbd04ff89367b1ff2dbe9ad1459",
+  "created": "2026-11-16T18:21:29+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_6.m",
+    "hash": "sha256:4060f04bae4601bbc3517b32eae4f141e6923f87c9cc277f693a49a7dc9bef21",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_sc.mat",
+      "hash": "sha256:667e23d67222fae3031608b833724e3f2708816a6c7698abd357723945867271",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S6c: S-F coupling and SC Gradients 1-2 of the 2,712 imaged target pixels",
+    "legend": {
+      "pixel": "linear index (ipind)",
+      "area_index": "area (1-26), the colour of each point",
+      "sf_coupling": "S-F coupling (x)",
+      "sc_gradient1": "SC Gradient 1 (y, left)",
+      "sc_gradient2": "SC Gradient 2 (y, right)"
+    }
+  }
+}

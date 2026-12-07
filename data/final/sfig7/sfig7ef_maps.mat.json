@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig7/sfig7ef_maps.mat",
+  "hash": "sha256:948819ebce6f36dbce3e24fd6115e64552d733c047d4b736b98ab8fcbcada5c7",
+  "created": "2026-11-18T14:55:57+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_7.m",
+    "hash": "sha256:a83f21b903028291804abc19d9b6990a80eb4875525daace7162fbc9442e515f",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sfc_augmented_r2.mat",
+      "hash": "sha256:05dc385475fe29dfc3c7f345e474bed1321b884e9aa69faf4061c21674ac9626",
+      "made_by": "scripts/process/cal_sfc_augmented_r2.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S7e-f: cross-validated S-F R2 of the augmented model (SC + distance + 1/path length + communicability; distance since 2026-11-18) and its gain over SC alone, as drawn",
+    "legend": {
+      "r2_augmented_map": "114 x 114; colour range 0-0.9 (0-0.8 until 2026-11-18)",
+      "r2_gain_map": "COMBINED minus SC; colour range 0-0.3 (0-0.2 until 2026-11-18)"
+    }
+  }
+}

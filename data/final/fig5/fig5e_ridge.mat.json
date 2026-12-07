@@ -1,0 +1,47 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig5/fig5e_ridge.mat",
+  "hash": "sha256:5cfe177a6bc8700045c21efe8b2f6007dab1bac961180c0673fcf67aae71e338",
+  "created": "2026-11-20T22:59:46+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_5.m",
+    "hash": "sha256:d77bc0284a21c677c2d61d367826f4b2b3fbe421fb31f7b86ab8ede9e3bf7a19",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/celltype_coupling.mat",
+      "hash": "sha256:fe48bd4414321a8d0a2940f62436257a6aa8e6d4c013dac686a3aa0cfa8dc8ad",
+      "made_by": "scripts/process/cal_celltype_coupling.m"
+    },
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+      "made_by": "scripts/process/export_connectivity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 5e: ridge regression of S-F coupling on the 109 cell-type maps, leave-one-area-out over the 26 areas; held-out prediction and the weights of the model refitted on all pixels",
+    "legend": {
+      "pixel": "imaged target pixel (linear index, 114 x 114, cortex_areas.mat ipind)",
+      "coupling": "S-F coupling (1 - target_dist)",
+      "coupling_z": "coupling z-scored over the pixels (the left map)",
+      "prediction_z": "held-out prediction at the chosen lambda, z-scored (the right map); NaN off the support",
+      "support": "pixels valid in every map",
+      "map_coupling": "coupling_z as drawn (114 x 114, NaN off the pixels), colour range -3 to 3",
+      "map_prediction": "prediction_z as drawn, colour range -5 to 5",
+      "weights": "weight of each map in the model refitted on all pixels (the bars, sorted)",
+      "weight_label": "cell type of each weight",
+      "weight_level": "class, subclass or neurotransmitter (bar colour)",
+      "lambda": "ridge penalty chosen by the published metric",
+      "intercept": "intercept of the refitted model"
+    }
+  }
+}

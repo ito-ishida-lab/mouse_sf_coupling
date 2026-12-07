@@ -1,0 +1,27 @@
+{
+  "figure": "sfig1",
+  "script": "scripts/results/make_sfig_1.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig1 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "hist-sc_recipe_similarity.png",
+      "panel": "d",
+      "description": "Similarity of the SC recipes: Spearman r between the SC of each of the 325 recipe pairs"
+    },
+    {
+      "file": "hist-sfc_map_recipe_similarity.png",
+      "panel": "e",
+      "description": "Pearson r between the S-F coupling maps of each of the 325 recipe pairs"
+    },
+    {
+      "file": "imsc-sfc_map_no_kernel.png",
+      "panel": "f",
+      "description": "S-F coupling map without the Gaussian kernel"
+    },
+    {
+      "file": "imsc-sfc_map_used.png",
+      "panel": "f",
+      "description": "S-F coupling map of the recipe used"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig1/sfig1d_recipes.csv",
+  "hash": "sha256:0309c07e38d2c77f104183645c391f96fcd9bbda452d96f75c7f15888e8eba9c",
+  "created": "2026-11-25T13:03:57+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_1.m",
+    "hash": "sha256:a762770881d6241a46e3fb9349ce47772adf9e8e964198174619ce404d46f6f6",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_stability.mat",
+      "hash": "sha256:a4bfbc651f08b98067f9b4dfbc56d7774de8976c0242246b28291bca4bf8b935",
+      "made_by": "scripts/process/cal_sc_stability.m"
+    },
+    {
+      "path": "data/interim/sc_recipe_similarity.mat",
+      "hash": "sha256:19086b7eaf99a0fbd4df8500a3e7189d38b9902421c4fb6d88c081f22d438024",
+      "made_by": "scripts/process/cal_sc_recipe_similarity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S1d-f: the 26 SC recipes (the key of sfig1de_recipe_pairs.csv) and the screen's scores of each, cited in the Supplementary Text",
+    "legend": {
+      "recipe": "row of the recipe screen; 1 is the recipe used in the main text",
+      "tp_mode": "aggregation along the streamline: sum or mean",
+      "kernel": "gaussian, or uniform (no kernel)",
+      "sigma_px": "Gaussian width, voxels (10 = 0.5 mm)",
+      "center": "Gaussian centre along the streamline",
+      "name": "the recipe in words",
+      "label": "used (row 1); A, smallest Spearman r with FC, and B, largest adjusted R2, as the Supplementary Text names them; no kernel (row 13, panel f)",
+      "sc_reference_rho": "Spearman r of log10 SC with the used SC, on the screen's 200,000 sampled edges",
+      "sc_fc_rho": "Spearman r of log10 SC with the group FC on the same edges",
+      "sc_fc_adjusted_r2": "adjusted R2 of the linear fit of FC on log10 SC on the same edges"
+    }
+  }
+}

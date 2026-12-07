@@ -1,0 +1,41 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig6/fig6f_cross_species.csv",
+  "hash": "sha256:faeda0b3d5d8009c76db6d9d4471bb19821937d35fabd97fbc373334c97baed5",
+  "created": "2026-11-16T18:32:09+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_6.m",
+    "hash": "sha256:9bfbd02ec6c09d704da169e82118481bad98978545a63c7d02e3596e6ef4d0d9",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments and in the text of manuscript cross-references, and it no longer writes fig6e_surface.mat, an alternative view of Fig. 6e that the article does not show; what it writes to the other files is as run (checked by running it, 2026-12-07)"
+  },
+  "inputs": [
+    {
+      "path": "data/raw/TransBrain_sfc_human2mouse.csv",
+      "hash": "sha256:3939778a230ccb7f591ffcc9805fb997f5726fa75af7b8e17bc56645a22b202c"
+    },
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+      "made_by": "scripts/process/export_connectivity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 6f: S-F R2 of the 26 mouse areas against the human S-F R2 translated to them with TransBrain (21 areas with a value)",
+    "legend": {
+      "area_index": "row of the areas in cortex_areas.mat; the scatter colours each by its area_color",
+      "acronym": "area",
+      "mouse_sf_r2": "mean S-F R2 (adjusted R2 of FC on log10 SC, r2_target) of the area's target pixels, both hemispheres (x)",
+      "mouse_sf_coupling": "mean rank-based S-F coupling (1 - target_dist) of the area's target pixels, both hemispheres; not drawn, not reported",
+      "human_sf_r2": "translated human S-F R2 (y); NaN: TransBrain has no value for the area",
+      "human_area": "TransBrain area whose value is used (VISrl takes PTLp's)",
+      "used": "area in the correlation"
+    }
+  }
+}

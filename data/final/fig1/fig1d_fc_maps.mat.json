@@ -1,0 +1,35 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig1/fig1d_fc_maps.mat",
+  "hash": "sha256:b6f8791a6301d15f4d4b368c738ed8049fd8b70e0edf41aafaf4edfa7b77546a",
+  "created": "2026-11-16T18:25:38+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_1.m",
+    "hash": "sha256:1a424ad745e639043d3bec25e8da94a271ee43f1ca6685bc06bff46ea7c57473",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/fcmaps_rs.mat",
+      "hash": "sha256:7a64874a3ff13285e77c8027b1a943539e66ee9f3faf8deed08292849f8466b2",
+      "made_by": "scripts/process/make_example_fc_maps.m"
+    },
+    {
+      "path": "data/interim/fcmap_rois.mat",
+      "hash": "sha256:e14864a17485c6f40be04ac1ca5805b13788605eb93c67988e2824ddc6c43489",
+      "made_by": "scripts/process/make_example_fc_maps.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 1d: seed FC maps from the raw and corrected signals, mean over 28 sessions (14 mice x 2)",
+    "legend": {
+      "raw": "Pearson r of every pixel with the seed ROI (5 x 5 pixels), raw 470-nm signal, mean over sessions; 0 outside the cortex",
+      "corrected": "the same for the corrected signal",
+      "edge": "area borders, not drawn",
+      "seed": "seed pixel [row col] of the 114 x 114 map (pixel_location(1735))",
+      "n_sessions": "sessions averaged"
+    }
+  }
+}

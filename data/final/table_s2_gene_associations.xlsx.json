@@ -1,0 +1,42 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/table_s2_gene_associations.xlsx",
+  "hash": "sha256:f6632342d47214d8564ac06c44d3db7eb4f02635c65edf9e89c9aaa05126ac08",
+  "created": "2026-11-16T18:33:15+09:00",
+  "producer": {
+    "script": "scripts/process/export_table_s2.m",
+    "hash": "sha256:3e837d11e93d180f3872ca738b340c112076fbc535f8382b1c0c2d3eb436dd5d",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/fig4/fig4h_genes.csv",
+      "hash": "sha256:8bf8668bf1c997701206dba8401ecaee811b9f708b6754043e507c6189dfa035",
+      "made_by": "scripts/process/export_fig_4.m"
+    },
+    {
+      "path": "data/final/coupling_phenotype_gene_nulls.csv",
+      "hash": "sha256:9c56d9df40c63f9b61b504af0e9c911b5874ca82a55ba2a7fc0402af0e298d44",
+      "made_by": "scripts/process/cal_coupling_phenotype_nulls.m"
+    }
+  ],
+  "semantic": {
+    "is": "Table S2: n, Spearman r, ordinary and adjusted R2, uncorrected p, FDR-q and spatially corrected p of each of the 1055 genes of Fig. 4h",
+    "legend": {
+      "README": "sheet: what each column holds",
+      "genes": "sheet: one row per gene, sorted by p",
+      "symbol": "gene symbol",
+      "name": "gene name",
+      "entrez_id": "Entrez ID",
+      "n": "areas where the gene has a value",
+      "r": "Spearman r with S-F coupling over those n areas (Fig. 4h)",
+      "r2": "ordinary R2 of the linear fit on the same areas (Fig. 4h x-axis: sign(r) * r2)",
+      "r2_adjusted": "sample-size adjusted R2 of the same fit, signed (negative when the fit explains less than chance)",
+      "p": "uncorrected p of r",
+      "q": "Benjamini-Hochberg q across the genes",
+      "p_spatial": "two-sided p of r against 20,000 bilateral Moran surrogates averaged into areas"
+    }
+  }
+}

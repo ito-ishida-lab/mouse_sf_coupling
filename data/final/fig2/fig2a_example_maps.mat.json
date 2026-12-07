@@ -1,0 +1,42 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig2/fig2a_example_maps.mat",
+  "hash": "sha256:b0699dd2a714241632fd9942f93dddfa6e86ebdfbed54a4aaa57a403d4946bdd",
+  "created": "2026-11-19T14:38:42+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_2.m",
+    "hash": "sha256:4f3bf427dfc008bbf720fa4b1a9fcb4c3842617b1e6a3975dcf5a9e9863edbd4",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/scmaps.mat",
+      "hash": "sha256:becd4519a6a842e3004395a18b99f2704e15cecaee975d6c6553ff500f80e704",
+      "made_by": "scripts/process/make_projection_density_maps.m"
+    },
+    {
+      "path": "data/interim/fcmaps_rs.mat",
+      "hash": "sha256:7a64874a3ff13285e77c8027b1a943539e66ee9f3faf8deed08292849f8466b2",
+      "made_by": "scripts/process/make_example_fc_maps.m"
+    },
+    {
+      "path": "data/interim/fcmap_rois.mat",
+      "hash": "sha256:e14864a17485c6f40be04ac1ca5805b13788605eb93c67988e2824ddc6c43489",
+      "made_by": "scripts/process/make_example_fc_maps.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 2a: SC and FC maps of five seeds (MOs, SSp-bfd, SSp-ll, VISp, RSP)",
+    "legend": {
+      "seeds": "seed index among the 3,518 topview source pixels",
+      "sc_maps": "PD from each seed (132 x 114 topview, area borders NaN); drawn as log10, colour range -5 to -1",
+      "seed_sc": "seed [x y] in the 132-row frame of sc_maps",
+      "fc_maps": "Pearson r of every pixel with the seed ROI (5 x 5 pixels), corrected signal, mean over sessions (114 x 114, rows 4-117 of the topview); 0 outside the cortex",
+      "seed_fc": "seed [x y] in the 114-row frame of fc_maps",
+      "edge": "area borders of fc_maps, not drawn",
+      "n_sessions": "sessions averaged"
+    }
+  }
+}

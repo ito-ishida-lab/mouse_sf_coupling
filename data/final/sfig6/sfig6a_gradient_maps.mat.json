@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig6/sfig6a_gradient_maps.mat",
+  "hash": "sha256:a2d70a093ee5346114946275180d7ac0949274c6d081ad8e292d15b5829dd7b2",
+  "created": "2026-11-16T18:21:27+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_6.m",
+    "hash": "sha256:4060f04bae4601bbc3517b32eae4f141e6923f87c9cc277f693a49a7dc9bef21",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/gradient_maps_rs.mat",
+      "hash": "sha256:5360fa3c92efc79a1a3ee58152fdc6f2460385cf5dddafd03b785977b075d620",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_sc.mat",
+      "hash": "sha256:667e23d67222fae3031608b833724e3f2708816a6c7698abd357723945867271",
+      "made_by": "scripts/process/make_grads.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S6a: Gradients 1-3 of the group FC (top) and of the SC (bottom), as drawn",
+    "legend": {
+      "fc_maps": "114 x 114 x 3, NaN off the 5,420 target pixels; colour range -7 to 7",
+      "sc_maps": "the same for the SC gradients"
+    }
+  }
+}

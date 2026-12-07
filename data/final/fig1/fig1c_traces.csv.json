@@ -1,0 +1,30 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig1/fig1c_traces.csv",
+  "hash": "sha256:a4fe623f2c4cc212596b93e4732c6c786c09176725c7425eb99df9b58063398b",
+  "created": "2026-11-16T18:25:37+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_1.m",
+    "hash": "sha256:1a424ad745e639043d3bec25e8da94a271ee43f1ca6685bc06bff46ea7c57473",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "M08-T001.mat",
+      "hash": "sha256:8c3dd58f48031c4f4d16bdbaa8e64b8f10da7289ec9597f1a55746e3755c28cf",
+      "note": "not shared"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 1c: raw and corrected dF/F at the example ROI of session M08-T001 (5 Hz per channel)",
+    "legend": {
+      "frame": "frame of the 5-Hz channel",
+      "time_s": "(frame-1)/5",
+      "raw_dff": "dF/F of the 470-nm signal (db), mean over the ROI pixels",
+      "corrected_dff": "dF/F after the 405-nm correction (df), mean over the ROI pixels",
+      "in_zoom": "frames 130-430, the 1-min inset"
+    }
+  }
+}

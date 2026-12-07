@@ -1,0 +1,57 @@
+{
+  "figure": "fig6",
+  "script": "scripts/results/make_fig_6.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig6 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "montage-functional_gradient_ca_data_top2.png",
+      "panel": "a",
+      "description": "FC gradients 1 and 2"
+    },
+    {
+      "file": "fig-gradient_area_scatter_fc.png",
+      "panel": "b",
+      "description": "Each pixel in the space of FC gradients 1 and 2, coloured by its position"
+    },
+    {
+      "file": "im-gradient_area_map.png",
+      "panel": "b",
+      "description": "Those colours on the topview"
+    },
+    {
+      "file": "scatter-fcg1_vs_scfc_dist.png",
+      "panel": "c",
+      "description": "S-F coupling against FC gradient 1"
+    },
+    {
+      "file": "scatter-fcg2_vs_scfc_dist.png",
+      "panel": "c",
+      "description": "S-F coupling against FC gradient 2"
+    },
+    {
+      "file": "bars-fcgrad_dist_rsquared.png",
+      "panel": "d",
+      "description": "Each mouse's R2 of S-F coupling against FC gradients 1 and 2"
+    },
+    {
+      "file": "fig-human_cortex_sfc_sideview.png",
+      "panel": "e",
+      "description": "Human S-F coupling (Collins et al., 2024) on the TransBrain atlas, side view"
+    },
+    {
+      "file": "fig-human_cortex_sfc_sideview2.png",
+      "panel": "e",
+      "description": "Human S-F coupling, the opposite side view"
+    },
+    {
+      "file": "fig-human_cortex_sfc_topview.png",
+      "panel": "e",
+      "description": "Human S-F coupling, top view"
+    },
+    {
+      "file": "scatter-sfc_human_vs_mouse_scatter_with_labels.png",
+      "panel": "f",
+      "description": "Human S-F coupling translated to the mouse against mouse S-F coupling, 21 areas, labelled"
+    }
+  ]
+}

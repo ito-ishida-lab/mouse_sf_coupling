@@ -1,0 +1,120 @@
+{
+  "figure": "fig2",
+  "script": "scripts/results/make_fig_2.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/fig2 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "imsc-example_acflt_pixel_ind_1139.png",
+      "panel": "a",
+      "description": "Example SC map of seed pixel 1139"
+    },
+    {
+      "file": "imsc-example_acflt_pixel_ind_1735.png",
+      "panel": "a",
+      "description": "Example SC map of seed pixel 1735"
+    },
+    {
+      "file": "imsc-example_acflt_pixel_ind_1927.png",
+      "panel": "a",
+      "description": "Example SC map of seed pixel 1927"
+    },
+    {
+      "file": "imsc-example_acflt_pixel_ind_2792.png",
+      "panel": "a",
+      "description": "Example SC map of seed pixel 2792"
+    },
+    {
+      "file": "imsc-example_acflt_pixel_ind_486.png",
+      "panel": "a",
+      "description": "Example SC map of seed pixel 486"
+    },
+    {
+      "file": "imsc-example_fc_pixel_ind_1139.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1139 (mean of 28 sessions)"
+    },
+    {
+      "file": "imsc-example_fc_pixel_ind_1735.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1735 (mean of 28 sessions)"
+    },
+    {
+      "file": "imsc-example_fc_pixel_ind_1927.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1927 (mean of 28 sessions)"
+    },
+    {
+      "file": "imsc-example_fc_pixel_ind_2792.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 2792 (mean of 28 sessions)"
+    },
+    {
+      "file": "imsc-example_fc_pixel_ind_486.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 486 (mean of 28 sessions)"
+    },
+    {
+      "file": "im-area_bar.png",
+      "panel": "b",
+      "description": "Area colour strip along the matrix axes"
+    },
+    {
+      "file": "im-area_bar_eql.png",
+      "panel": "b",
+      "description": "Area colour strip, equal length for each area"
+    },
+    {
+      "file": "imsc-area_color_map_rh.png",
+      "panel": "b",
+      "description": "Cortical areas and their colours, right hemisphere"
+    },
+    {
+      "file": "mat-fcmat_df.png",
+      "panel": "b",
+      "description": "FC matrix, corrected signal",
+      "needs": [
+        "data/final/shared/sc_matrix.mat",
+        "data/final/shared/fc_matrix.mat"
+      ]
+    },
+    {
+      "file": "mat-scmat.png",
+      "panel": "b",
+      "description": "SC matrix",
+      "needs": [
+        "data/final/shared/sc_matrix.mat",
+        "data/final/shared/fc_matrix.mat"
+      ]
+    },
+    {
+      "file": "scatter-acfc_scatter_db.png",
+      "panel": "c",
+      "description": "FC against SC, raw signal (5,000 connections)"
+    },
+    {
+      "file": "scatter-acfc_scatter_df.png",
+      "panel": "c",
+      "description": "FC against SC, corrected signal (5,000 connections)"
+    },
+    {
+      "file": "bars-linear_fit_r_squared_cv.png",
+      "panel": "d",
+      "description": "Split-half cross-validated R2 of FC from log10 SC, raw and corrected signal"
+    },
+    {
+      "file": "fig-sc_fc_eud_profiles_hemisphere_fc.png",
+      "panel": "e",
+      "description": "FC against Euclidean distance, by hemisphere"
+    },
+    {
+      "file": "fig-sc_fc_eud_profiles_hemisphere_sc.png",
+      "panel": "e",
+      "description": "SC against Euclidean distance, by hemisphere"
+    },
+    {
+      "file": "fig-sc_fc_ipsi_contra_fit_partial_residual.png",
+      "panel": "f",
+      "description": "FC adjusted to the median distance (partial residual) against log10 SC, ipsilateral and contralateral connections, with the fits of the model with distance"
+    }
+  ]
+}

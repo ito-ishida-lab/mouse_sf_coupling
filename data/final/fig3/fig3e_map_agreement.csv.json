@@ -1,0 +1,38 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig3/fig3e_map_agreement.csv",
+  "hash": "sha256:2b4170b728571d8f1d967805d27d39df51a5e978555fc28dff9979169d90c6e3",
+  "created": "2026-11-24T14:36:35+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_3.m",
+    "hash": "sha256:c9b7fcab37888c642a5023766ede0a1886bd7be6ac7408778d57e497614d04bf",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/local_coupling_splits.mat",
+      "hash": "sha256:1bcdb06778dd331b3872805babb1fe7b966b725412f02bdda21c757dfedb8433",
+      "made_by": "scripts/process/cal_local_coupling_splits.m"
+    },
+    {
+      "path": "data/interim/local_coupling_loso.mat",
+      "hash": "sha256:03baae986e3e9092a8bca7ce7068c32d61307f74ced4e4cc91400d384e2acb2d",
+      "made_by": "scripts/process/cal_local_coupling_loso.m"
+    },
+    {
+      "path": "data/interim/local_coupling_baseline.mat",
+      "hash": "sha256:777ffb1f993079d18a3de387c4aac33fee042398a11adcd9b1a0022a090ba706",
+      "made_by": "scripts/process/cal_local_coupling_baseline.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 3e: Pearson r between S-F coupling maps over the 5,420 target pixels",
+    "legend": {
+      "analysis": "split_half: half A vs half B of each split; loso: each held-out mouse's map vs the map of the other 13 mice's averaged FC (since 2026-11-18; before, vs the all-14 group map)",
+      "unit": "split number, or held-out mouse",
+      "pearson_r": "Pearson r"
+    }
+  }
+}

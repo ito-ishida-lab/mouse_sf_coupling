@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig3/fig3g_layer_maps.mat",
+  "hash": "sha256:72f5077ff2c6931f84193550d2410a83c6e1a773e4764b7b79054c232c4ade29",
+  "created": "2026-11-24T14:36:37+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_3.m",
+    "hash": "sha256:c9b7fcab37888c642a5023766ede0a1886bd7be6ac7408778d57e497614d04bf",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_cux.mat",
+      "hash": "sha256:c8e02c72674fc4b4211f9a7b99c4ff07bebc33b3b2703ff807cb617edabfbaad",
+      "made_by": "scripts/process/calc_sc_fc_distance_layers.m"
+    },
+    {
+      "path": "data/interim/sc_fc_dist_rbp.mat",
+      "hash": "sha256:b2dcdb0f5ff360ebd545bf7d6976bb912cd55886664bb0f34311da20f46f20d9",
+      "made_by": "scripts/process/calc_sc_fc_distance_layers.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 3g: S-F coupling maps of the Cux2 (7 mice) and Rbp4 (5 mice) lines, Spearman r of SC and the line's mean FC per target pixel",
+    "legend": {
+      "map_cux": "Cux2 (114 x 114), colour range 0.4-1",
+      "map_rbp": "Rbp4"
+    }
+  }
+}

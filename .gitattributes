@@ -1,0 +1,10 @@
+# Every file is stored byte for byte as exported, with no line-ending conversion:
+# provenance sidecars and the Snakefile pin SHA-256 hashes of files in this repository.
+* -text
+*.mat binary
+*.fig binary
+*.png binary
+*.xlsx binary
+*.gz binary
+*.nii binary
+*.nrrd binary

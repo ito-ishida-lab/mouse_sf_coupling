@@ -1,0 +1,66 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig1/fig1a_model_pd.mat",
+  "hash": "sha256:ddb8ca607147e8d9029c22ee72956cf11756909e54fc8ab23e6db53eef842a53",
+  "created": "2026-11-16T18:25:22+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_1.m",
+    "hash": "sha256:1a424ad745e639043d3bec25e8da94a271ee43f1ca6685bc06bff46ea7c57473",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/ambca_knox/nodes.mat",
+      "hash": "sha256:2d1e12e42f47cd15199c47415c8aa20ce57cc02028f52ea9a80959855c2df72e"
+    },
+    {
+      "path": "data/ambca_knox/weights.mat",
+      "hash": "sha256:4f98363c5ba1d7f47ef882b644e6709270891daa65c96e84d6b06e95ccdb8986"
+    },
+    {
+      "path": "data/ambca_knox/source_mask.mat",
+      "hash": "sha256:bc7ad5bdbd24cdf818bd7031f42a01f41bc286b88804eaa95ff8a5381aaf4b59"
+    },
+    {
+      "path": "data/ambca_knox/target_mask.mat",
+      "hash": "sha256:00ebddcce71c5e303f2a42e573d38960a9e6338c55f5995a38d7e516cb94603c"
+    },
+    {
+      "path": ".env/ccf_streamline/topview_100.mat",
+      "hash": "sha256:974554dbb38b41064c2a50a27e7b99bb78b612af0daf54e90b9015f434bd9392"
+    },
+    {
+      "path": "injection_density_100.nrrd",
+      "hash": "sha256:1b8dd40ad4384e7087f84795579a40ef402a0e4138f7913f08d9ea72eeaa3a5c",
+      "note": "not shared"
+    },
+    {
+      "path": "projection_density_100.nrrd",
+      "hash": "sha256:0160d940656adf2efe6c05d5e4dcf256ba4599a3ff7464836c87fdd563c07fda",
+      "note": "not shared"
+    },
+    {
+      "path": "injection_density_100.nrrd",
+      "hash": "sha256:3df29b42b4e24bd5b8296cc49291a60148b90dbe90b88109ad1a56b16ccedacf",
+      "note": "not shared"
+    },
+    {
+      "path": "projection_density_100.nrrd",
+      "hash": "sha256:e1d6f229bc2156325f31306b4d6595f4761765bfb8208097e676ce0dcc75a0ec",
+      "note": "not shared"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 1a: Knox-model projection density (PD) of AMBCA experiments 100141599 and 100142655",
+    "legend": {
+      "experiment": "AMBCA experiment of each slice",
+      "volume": "model PD, target voxels of the 100-um CCF volume (132 x 80 x 114 x experiment), 0 elsewhere; drawn with sfc.ccfVol",
+      "brain": "brain mask of the same volume (target_mask vol_bi), the outline of the 3D render",
+      "topview": "0.1 x mean model PD along each topview streamline (132 x 114 x experiment), NaN outside the cortex; pixels (52,45) and (52,70) copy the pixel above; drawn as log10, colour range -5 to -1",
+      "r_real": "Pearson r between model and real PD over the target voxels",
+      "centroid": "injection-density-weighted centroid of the injection, CCF voxel indices (1-based, 100 um)"
+    }
+  }
+}

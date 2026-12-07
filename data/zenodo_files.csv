@@ -1,0 +1,7 @@
+name,size,sha256,version_added,figures,project_path
+sc_matrix.mat,112534412,90300056f0ce1557a483681de3dac3a343037210360c8ed1e4f918f29b869273,1,Fig. 2b; the core S-F coupling (Fig. 3b); Fig. S7c features are computed from it,data/final/shared/sc_matrix.mat
+fc_matrix.mat,217830904,6a0d92c524fd52252b02ca354b8240a1a195e850c4c6e063e5996111732fe23b,1,Fig. 2b; the core S-F coupling (Fig. 3b),data/final/shared/fc_matrix.mat
+cortex_areas.mat,14058,3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b,1,"pixel and area index of every matrix; area colours of Figs. 2-4, 6, S4, S6, S7",data/final/shared/cortex_areas.mat
+fc_matrix_cux2_rbp4.mat,218341115,849f94ad83539a79ec8483ff4288ebadcf2e206bde5233fa3e84bb735c5c4506,1,Fig. S2b,data/final/sfig2/sfig2b_fc_matrices.mat
+fc_matrix_movement_regression.mat,330108635,27bbb123e4820c31aa8272aaccf22f7a6affef59bbfa4bf3f11ddf0dcefb1483,1,Fig. S4e,data/final/sfig4/sfig4e_fc.mat
+celltype_maps.mat,16497946,d9bb3364e4d1b22eaea31d2e7fd396a63ee737cad699f6c17669a108bee1133b,1,"Figs. 5c-e (Fig. 5c draws nine of the maps); not needed to redraw the figures, which use data/final/fig5",data/interim/celltype_maps.mat

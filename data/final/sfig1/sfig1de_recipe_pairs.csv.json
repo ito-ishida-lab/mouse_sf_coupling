@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig1/sfig1de_recipe_pairs.csv",
+  "hash": "sha256:ebe367ec7f31607a758362963fa0bc1e81cb7d1f50754acca39368666ceb253d",
+  "created": "2026-11-25T13:03:58+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_1.m",
+    "hash": "sha256:a762770881d6241a46e3fb9349ce47772adf9e8e964198174619ce404d46f6f6",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_recipe_similarity.mat",
+      "hash": "sha256:19086b7eaf99a0fbd4df8500a3e7189d38b9902421c4fb6d88c081f22d438024",
+      "made_by": "scripts/process/cal_sc_recipe_similarity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S1d-e: every pair of the 26 SC recipes (325), how similar their SC matrices (d) and their S-F coupling maps (e) are; the histograms of d and e count these pairs",
+    "legend": {
+      "recipe_a": "screen row of one recipe (sfig1d_recipes.csv)",
+      "recipe_b": "screen row of the other",
+      "name_a": "recipe a in words",
+      "name_b": "recipe b in words",
+      "sc_spearman_r": "Spearman r of the two log10 SC matrices over all edges (2,712 x 5,420, all finite) (d)",
+      "map_pearson_r": "Pearson r of the two target S-F coupling maps (1 - S-F distance, 5,420 pixels) (e)",
+      "same_kernel_sum_vs_mean": "true for the 13 pairs that differ only by sum or mean along the streamline (their maps are identical)"
+    }
+  }
+}

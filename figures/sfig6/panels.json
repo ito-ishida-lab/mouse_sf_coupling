@@ -1,0 +1,52 @@
+{
+  "figure": "sfig6",
+  "script": "scripts/results/make_sfig_6.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig6 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "montage-functional_gradient_ca_data_top3.png",
+      "panel": "a",
+      "description": "FC gradients 1-3"
+    },
+    {
+      "file": "montage-structural_gradient_top3.png",
+      "panel": "a",
+      "description": "SC gradients 1-3"
+    },
+    {
+      "file": "lines-gradient_lambda.png",
+      "panel": "b",
+      "description": "Variance explained by the top 20 gradients"
+    },
+    {
+      "file": "scatter-scg1_vs_scfc_dist.png",
+      "panel": "c",
+      "description": "S-F coupling against SC gradient 1"
+    },
+    {
+      "file": "scatter-scg2_vs_scfc_dist.png",
+      "panel": "c",
+      "description": "S-F coupling against SC gradient 2"
+    },
+    {
+      "file": "bars-scgrad_dist_rsquared.png",
+      "panel": "d",
+      "description": "Each mouse's R2 of S-F coupling against the SC gradients"
+    },
+    {
+      "file": "bars-gradient_coupling_split_g1.png",
+      "panel": "e",
+      "description": "FC gradient 1: correlation with S-F coupling within and across halves; dashed, the full sample"
+    },
+    {
+      "file": "bars-gradient_coupling_split_g2.png",
+      "panel": "e",
+      "description": "FC gradient 2: correlation with S-F coupling within and across halves; dashed, the full sample"
+    },
+    {
+      "file": "scatter-gradient_coupling_split_example.png",
+      "panel": "f",
+      "description": "Example split: FC gradient 2 of one half against S-F coupling of the other"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig2/sfig2c_scatter_edges.csv",
+  "hash": "sha256:28bb7ec6c1300c50a143a1faf426e545d4058bb152eefe873026ebb7683ae7d6",
+  "created": "2026-11-16T18:25:56+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_2.m",
+    "hash": "sha256:7ba8ff2df8043dca592c1661e9c4d123c0af03dd88c3b60bf1214bd46d8d4a0b",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/shared/sc_matrix.mat",
+      "hash": "sha256:90300056f0ce1557a483681de3dac3a343037210360c8ed1e4f918f29b869273",
+      "made_by": "scripts/process/export_connectivity.m"
+    },
+    {
+      "path": "data/final/sfig2/sfig2b_fc_matrices.mat",
+      "hash": "sha256:849f94ad83539a79ec8483ff4288ebadcf2e206bde5233fa3e84bb735c5c4506",
+      "made_by": "scripts/process/export_sfig_2.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S2c: the 5,000 connections plotted, those of Fig. 2c (randperm after rng(1234))",
+    "legend": {
+      "idx": "linear index into the 2,712 x 5,420 matrices",
+      "source": "row (seed pixel)",
+      "target": "column (target pixel)",
+      "log10_sc": "log10 SC (x)",
+      "fc_cux": "group FC, Cux2 (y, left)",
+      "fc_rbp": "group FC, Rbp4 (y, right)"
+    }
+  }
+}

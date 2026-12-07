@@ -1,0 +1,44 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/table_s4_partial_correlations.csv",
+  "hash": "sha256:f93e4c73dda8e4fd891173d5016c5f0d0748bceba5342b613b6634d179976068",
+  "created": "2026-11-24T21:44:03+09:00",
+  "producer": {
+    "script": "scripts/process/export_table_s4.m",
+    "hash": "sha256:b3c4c415d8f11983ac06976666d41aa8230e4ea54f6cb5b95794944bbc268349",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/coupling_phenotype_covariate_controls.csv",
+      "hash": "sha256:587bea0719242dfe4e097e8a89f62d56e02eb14135b7c0f0563f6d9eb98aec5c",
+      "made_by": "scripts/process/cal_coupling_phenotype_covariates.m"
+    },
+    {
+      "path": "data/interim/coupling_phenotype_covariates.mat",
+      "hash": "sha256:571bd1dbbc311a47b40537d94265dc924dfd9e6bddb71a0f9ca86a117b307149",
+      "made_by": "scripts/process/cal_coupling_phenotype_covariates.m"
+    },
+    {
+      "path": "data/interim/coupling_phenotype_reproduction.mat",
+      "hash": "sha256:b20cb7465183a39807a227bf10da1294e67373a1a03a0585f66c0e1ebf10d35d",
+      "made_by": "scripts/process/cal_coupling_phenotype_inputs.m"
+    }
+  ],
+  "semantic": {
+    "is": "Table S4: partial Spearman correlations of S-F coupling with T1w/T2w (Fig. 4a) and oligodendrocyte density (Fig. 4b) under each control, unrounded",
+    "legend": {
+      "control": "control, as labelled in the supplement",
+      "control_key": "its key in the covariate-control table",
+      "t1t2_r": "partial Spearman r with T1w/T2w",
+      "t1t2_n": "areas used",
+      "oligodendrocyte_r": "partial Spearman r with oligodendrocyte density",
+      "oligodendrocyte_n": "areas used",
+      "t1t2_delta_r": "t1t2_r minus the uncontrolled r on all areas",
+      "oligodendrocyte_delta_r": "oligodendrocyte_r minus the uncontrolled r on all areas",
+      "note": "note of the covariate-control table"
+    }
+  }
+}

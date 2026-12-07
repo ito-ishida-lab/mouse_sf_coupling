@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and the Zenodo record of the data (see README.md)."
+title: "mouse_sf_coupling: code and source data for 'Structure-Function Coupling Aligns with Multimodal Gradients in the Mouse Cortex'"
+type: software
+authors:
+  - given-names: Ruixiang
+    family-names: Li
+    affiliation: "Graduate School of Brain Science, Doshisha University; Laboratory for Brain Development and Disorders, RIKEN Center for Brain Science"
+  - given-names: Mika
+    family-names: Takahashi
+    affiliation: "Laboratory for Brain Development and Disorders, RIKEN Center for Brain Science"
+  - given-names: Mizuki
+    family-names: Kurosawa
+    affiliation: "Laboratory for Brain Development and Disorders, RIKEN Center for Brain Science"
+  - given-names: Teppei
+    family-names: Matsui
+    affiliation: "Graduate School of Brain Science, Doshisha University"
+    email: tematsui@mail.doshisha.ac.jp
+  - given-names: Aya
+    family-names: Ito-Ishida
+    affiliation: "Laboratory for Brain Development and Disorders, RIKEN Center for Brain Science"
+    email: aya.ishida@riken.jp
+contact:
+  - given-names: Ruixiang
+    family-names: Li
+    email: ruix-li@outlook.com
+repository-code: "https://github.com/ito-ishida-lab/mouse_sf_coupling"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - structural connectivity
+  - functional connectivity
+  - structure-function coupling
+  - mouse cortex
+  - wide-field calcium imaging

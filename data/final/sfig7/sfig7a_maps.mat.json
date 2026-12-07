@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig7/sfig7a_maps.mat",
+  "hash": "sha256:0a24d1c5e5c3f6c982c0f968c009dcd10a447f9dfe08e73d9db4452685696ec8",
+  "created": "2026-11-18T14:52:30+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_7.m",
+    "hash": "sha256:a83f21b903028291804abc19d9b6990a80eb4875525daace7162fbc9442e515f",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S7a: S-F R2 (linear model of FC on log10 SC, per target pixel) and the rank-based S-F coupling; a draws the S-F R2 map",
+    "legend": {
+      "r2_map": "114 x 114, NaN off the 5,420 target pixels; colour range 0-0.8 in a, 0-0.9 as e's SC-only map (since 2026-11-18)",
+      "coupling_map": "the same, 1 - S-F distance (not drawn)"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "prefrontal": [
+    "FRP",
+    "ACAd",
+    "PL"
+  ],
+  "lateral": [
+    "TEa"
+  ],
+  "somatomotor": [
+    "SSs",
+    "SSp-bfd",
+    "SSp-tr",
+    "SSp-ll",
+    "SSp-ul",
+    "SSp-un",
+    "SSp-n",
+    "SSp-m",
+    "MOp",
+    "MOs"
+  ],
+  "visual": [
+    "VISal",
+    "VISl",
+    "VISp",
+    "VISpl",
+    "VISli",
+    "VISpor",
+    "VISrl"
+  ],
+  "medial": [
+    "VISa",
+    "VISam",
+    "VISpm",
+    "RSPagl",
+    "RSPd",
+    "RSPv"
+  ],
+  "aud": [
+    "AUDd",
+    "AUDp",
+    "AUDpo",
+    "AUDv"
+  ]
+}

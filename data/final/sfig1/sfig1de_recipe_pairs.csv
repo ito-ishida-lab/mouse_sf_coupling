@@ -1,0 +1,326 @@
+recipe_a,recipe_b,name_a,name_b,sc_spearman_r,map_pearson_r,same_kernel_sum_vs_mean
+1,2,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 5 | surface,0.98882803251611606,0.99412431719231187,0
+1,3,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 5 | quarter,0.99437827836768478,0.99722939630333052,0
+1,4,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 5 | midpoint,0.99936089166932962,0.99973312502332112,0
+1,5,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 5 | three_quarter,0.99615199059104764,0.99688301980973326,0
+1,6,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 10 | surface,0.99319308860252997,0.99673006960214394,0
+1,7,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 10 | quarter,0.99734267904561635,0.99864694194993064,0
+1,8,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 10 | three_quarter,0.99713737122603063,0.9978100975491937,0
+1,9,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 20 | surface,0.99900168132789979,0.99938236284290249,0
+1,10,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 20 | quarter,0.99983329892261874,0.99989828022051641,0
+1,11,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 20 | midpoint,0.9996595532564323,0.99979850717345142,0
+1,12,sum | gaussian | sigma 10 | midpoint,sum | gaussian | sigma 20 | three_quarter,0.99858170961501858,0.99895495913133958,0
+1,13,sum | gaussian | sigma 10 | midpoint,sum | uniform,0.99934187854847989,0.99959117188618529,0
+1,14,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 5 | surface,0.98607021269707307,0.99412431719231187,0
+1,15,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 5 | quarter,0.99163012740826795,0.99722939630333052,0
+1,16,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 5 | midpoint,0.9964965082748074,0.99973312502332112,0
+1,17,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 5 | three_quarter,0.99238118389736063,0.99688301980973326,0
+1,18,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 10 | surface,0.99034044514850372,0.99673006960214394,0
+1,19,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 10 | quarter,0.99450412341046646,0.99864694194993064,0
+1,20,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 10 | midpoint,0.99688297790777436,1,1
+1,21,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 10 | three_quarter,0.99337883734900434,0.9978100975491937,0
+1,22,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | surface,0.99593637922727396,0.99938236284290249,0
+1,23,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | quarter,0.9966323970240818,0.99989828022051641,0
+1,24,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | midpoint,0.99627131753194631,0.99979850717345142,0
+1,25,sum | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99497281164926599,0.99895495913133958,0
+1,26,sum | gaussian | sigma 10 | midpoint,mean | uniform,0.99582453214626399,0.99959117188618529,0
+2,3,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 5 | quarter,0.99801384322741082,0.99831712662894356,0
+2,4,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 5 | midpoint,0.99145749348264867,0.99511496605579908,0
+2,5,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 5 | three_quarter,0.97412812235571256,0.98503736248912632,0
+2,6,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 10 | surface,0.99907853345682596,0.99919659010946382,0
+2,7,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 10 | quarter,0.99635332520367448,0.99768842243596068,0
+2,8,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 10 | three_quarter,0.97684785770168214,0.9870975911189096,0
+2,9,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 20 | surface,0.99415482132865263,0.99693289758808112,0
+2,10,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 20 | quarter,0.99078637197067976,0.99535880496212481,0
+2,11,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 20 | midpoint,0.98647028936930237,0.99309640707717883,0
+2,12,sum | gaussian | sigma 5 | surface,sum | gaussian | sigma 20 | three_quarter,0.98173392827406059,0.99026728425146593,0
+2,13,sum | gaussian | sigma 5 | surface,sum | uniform,0.98547260213848298,0.99261231457831811,0
+2,14,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | surface,0.99721169014427313,0.99999999999999978,1
+2,15,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | quarter,0.99517797048762857,0.99831712662894356,0
+2,16,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | midpoint,0.98833739398374176,0.99511496605579908,0
+2,17,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | three_quarter,0.96990940155926353,0.98503736248912632,0
+2,18,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | surface,0.99614431473570764,0.99919659010946382,0
+2,19,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | quarter,0.99332728459512898,0.99768842243596068,0
+2,20,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | midpoint,0.98538052017891642,0.99412431719231187,0
+2,21,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | three_quarter,0.97265372323005395,0.9870975911189096,0
+2,22,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | surface,0.99082149768245587,0.99693289758808112,0
+2,23,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | quarter,0.98726427844522402,0.99535880496212481,0
+2,24,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | midpoint,0.98271487395377966,0.99309640707717883,0
+2,25,sum | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | three_quarter,0.97772153677216245,0.99026728425146593,0
+2,26,sum | gaussian | sigma 5 | surface,mean | uniform,0.98157818337393321,0.99261231457831811,0
+3,4,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 5 | midpoint,0.99661025866476305,0.99792810077074445,0
+3,5,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 5 | three_quarter,0.9820804749567017,0.98910895244060448,0
+3,6,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 10 | surface,0.99964537178579216,0.9995864043787972,0
+3,7,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 10 | quarter,0.99931732181099175,0.99960197895855318,0
+3,8,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 10 | three_quarter,0.98431102977992768,0.99117314540891011,0
+3,9,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 20 | surface,0.99772216827691107,0.99893760184757263,0
+3,10,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 20 | quarter,0.99544317534886295,0.99796783862794769,0
+3,11,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 20 | midpoint,0.99214076825920161,0.99628237955814969,0
+3,12,sum | gaussian | sigma 5 | quarter,sum | gaussian | sigma 20 | three_quarter,0.98825539952241737,0.9939645150879528,0
+3,13,sum | gaussian | sigma 5 | quarter,sum | uniform,0.99113272448078615,0.9957848096666817,0
+3,14,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | surface,0.99518406044680663,0.99831712662894367,0
+3,15,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | quarter,0.99713520158636904,0.99999999999999978,1
+3,16,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | midpoint,0.99348217589683518,0.99792810077074445,0
+3,17,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | three_quarter,0.97786578123061152,0.98910895244060448,0
+3,18,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | surface,0.99667666322507331,0.9995864043787972,0
+3,19,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | quarter,0.99627289375060768,0.99960197895855318,0
+3,20,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | midpoint,0.99092907737870128,0.99722939630333052,0
+3,21,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | three_quarter,0.98012064148399158,0.99117314540891011,0
+3,22,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | surface,0.99437650268496502,0.99893760184757263,0
+3,23,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | quarter,0.99191516680823899,0.99796783862794769,0
+3,24,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | midpoint,0.98838389766814383,0.99628237955814969,0
+3,25,sum | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | three_quarter,0.98424393277768796,0.9939645150879528,0
+3,26,sum | gaussian | sigma 5 | quarter,mean | uniform,0.98723548937154582,0.9957848096666817,0
+4,5,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 5 | three_quarter,0.99321675135375309,0.99561505713477949,0
+4,6,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 10 | surface,0.99554973894602306,0.99769889063954653,0
+4,7,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 10 | quarter,0.99876215643862132,0.99923137448573351,0
+4,8,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 10 | three_quarter,0.99424620546337783,0.99639692152427539,0
+4,9,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 20 | surface,0.99935322705274698,0.99966725948284219,0
+4,10,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 20 | quarter,0.99925972823575548,0.9997220288057086,0
+4,11,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 20 | midpoint,0.99813026197785215,0.99909392580595846,0
+4,12,sum | gaussian | sigma 5 | midpoint,sum | gaussian | sigma 20 | three_quarter,0.99618785490869566,0.99774532582684805,0
+4,13,sum | gaussian | sigma 5 | midpoint,sum | uniform,0.99748005018925434,0.99871345082588836,0
+4,14,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 5 | surface,0.98859366977712815,0.99511496605579908,0
+4,15,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 5 | quarter,0.99373700866248127,0.99792810077074445,0
+4,16,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 5 | midpoint,0.99695378360778752,1,1
+4,17,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 5 | three_quarter,0.98918694313358324,0.99561505713477949,0
+4,18,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | surface,0.99257226866185522,0.99769889063954653,0
+4,19,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | quarter,0.99576105985097541,0.99923137448573351,0
+4,20,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | midpoint,0.99602697002151386,0.99973312502332101,0
+4,21,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | three_quarter,0.99022973987582097,0.99639692152427539,0
+4,22,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | surface,0.99608929684042891,0.99966725948284219,0
+4,23,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | quarter,0.99583952307409052,0.9997220288057086,0
+4,24,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | midpoint,0.99450519727395259,0.99909392580595846,0
+4,25,sum | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99232872398733629,0.99774532582684805,0
+4,26,sum | gaussian | sigma 5 | midpoint,mean | uniform,0.9937193389867961,0.99871345082588836,0
+5,6,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 10 | surface,0.98035248149542109,0.98866220290085738,0
+5,7,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 10 | quarter,0.98758322975188695,0.99202108242623122,0
+5,8,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 10 | three_quarter,0.99975106060774477,0.99964314743223637,0
+5,9,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 20 | surface,0.99170269231515062,0.99402240234456185,0
+5,10,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 20 | quarter,0.99500601469386851,0.99596793289166241,0
+5,11,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 20 | midpoint,0.99746235831636498,0.99765376962615471,0
+5,12,sum | gaussian | sigma 5 | three_quarter,sum | gaussian | sigma 20 | three_quarter,0.99886981414873244,0.99871800748632356,0
+5,13,sum | gaussian | sigma 5 | three_quarter,sum | uniform,0.99777481052575623,0.99788090861851586,0
+5,14,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 5 | surface,0.97152294491363123,0.98503736248912632,0
+5,15,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 5 | quarter,0.97950634182010765,0.98910895244060448,0
+5,16,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 5 | midpoint,0.9906255921152034,0.99561505713477949,0
+5,17,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 5 | three_quarter,0.99668011961749692,1,1
+5,18,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | surface,0.97767478161700161,0.98866220290085738,0
+5,19,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | quarter,0.9849732781013375,0.99202108242623122,0
+5,20,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | midpoint,0.99336624461349332,0.99688301980973337,0
+5,21,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | three_quarter,0.99642862406597532,0.99964314743223637,0
+5,22,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | surface,0.98892181621706943,0.99402240234456185,0
+5,23,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | quarter,0.99213066679148876,0.99596793289166241,0
+5,24,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | midpoint,0.9944407881195837,0.99765376962615471,0
+5,25,sum | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | three_quarter,0.99566417688179198,0.99871800748632356,0
+5,26,sum | gaussian | sigma 5 | three_quarter,mean | uniform,0.99463602828728803,0.99788090861851586,0
+6,7,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 10 | quarter,0.99890969244402938,0.99945994049835973,0
+6,8,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 10 | three_quarter,0.98258929749032675,0.99034664357986091,0
+6,9,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 20 | surface,0.9972338260302227,0.99886847647220744,0
+6,10,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 20 | quarter,0.99457468376803237,0.99760684270278521,0
+6,11,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 20 | midpoint,0.99092224313471777,0.99563592459086248,0
+6,12,sum | gaussian | sigma 10 | surface,sum | gaussian | sigma 20 | three_quarter,0.98675616283682321,0.99307015138233856,0
+6,13,sum | gaussian | sigma 10 | surface,sum | uniform,0.98992828772676067,0.99510536382159764,0
+6,14,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 5 | surface,0.99635758080764159,0.99919659010946393,0
+6,15,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 5 | quarter,0.99688400025170465,0.9995864043787972,0
+6,16,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 5 | midpoint,0.99252094375476707,0.99769889063954642,0
+6,17,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 5 | three_quarter,0.97623497672426518,0.98866220290085738,0
+6,18,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | surface,0.99713785331918747,0.99999999999999978,1
+6,19,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | quarter,0.99596793502166603,0.99945994049835973,0
+6,20,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | midpoint,0.98984279441974765,0.99673006960214405,0
+6,21,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | three_quarter,0.97849713280990858,0.99034664357986091,0
+6,22,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | surface,0.9939907364860715,0.99886847647220744,0
+6,23,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | quarter,0.99114774558232854,0.99760684270278521,0
+6,24,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | midpoint,0.9872653748019089,0.99563592459086248,0
+6,25,sum | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | three_quarter,0.98284422596620746,0.99307015138233856,0
+6,26,sum | gaussian | sigma 10 | surface,mean | uniform,0.98613209055639706,0.99510536382159764,0
+7,8,sum | gaussian | sigma 10 | quarter,sum | gaussian | sigma 10 | three_quarter,0.98932428684586116,0.99350600276013112,0
+7,9,sum | gaussian | sigma 10 | quarter,sum | gaussian | sigma 20 | surface,0.99945477566825736,0.99979477510812798,0
+7,10,sum | gaussian | sigma 10 | quarter,sum | gaussian | sigma 20 | quarter,0.99805168099421904,0.99914446909942489,0
+7,11,sum | gaussian | sigma 10 | quarter,sum | gaussian | sigma 20 | midpoint,0.99561383765473477,0.99777957855963162,0
+7,12,sum | gaussian | sigma 10 | quarter,sum | gaussian | sigma 20 | three_quarter,0.99250127164531921,0.99575275931144158,0
+7,13,sum | gaussian | sigma 10 | quarter,sum | uniform,0.99479307562746888,0.99731589740773618,0
+7,14,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 5 | surface,0.99357145454145168,0.99768842243596068,0
+7,15,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 5 | quarter,0.99651424375647724,0.99960197895855329,0
+7,16,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 5 | midpoint,0.99574206353900296,0.99923137448573351,0
+7,17,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 5 | three_quarter,0.98352290423493349,0.99202108242623122,0
+7,18,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | surface,0.99600402472196048,0.99945994049835973,0
+7,19,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | quarter,0.9970470182539044,1,1
+7,20,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | midpoint,0.99402019871236247,0.99864694194993064,0
+7,21,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | three_quarter,0.98528531419046339,0.99350600276013112,0
+7,22,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | surface,0.9962221866886507,0.99979477510812798,0
+7,23,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | quarter,0.99464934301912111,0.99914446909942489,0
+7,24,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | midpoint,0.9919931378868112,0.99777957855963162,0
+7,25,sum | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | three_quarter,0.9886340499609293,0.99575275931144158,0
+7,26,sum | gaussian | sigma 10 | quarter,mean | uniform,0.99103491194193816,0.99731589740773618,0
+8,9,sum | gaussian | sigma 10 | three_quarter,sum | gaussian | sigma 20 | surface,0.99320280714977149,0.9952497592134304,0
+8,10,sum | gaussian | sigma 10 | three_quarter,sum | gaussian | sigma 20 | quarter,0.99626292659570803,0.99710617674752167,0
+8,11,sum | gaussian | sigma 10 | three_quarter,sum | gaussian | sigma 20 | midpoint,0.99846016142447402,0.99868784338263172,0
+8,12,sum | gaussian | sigma 10 | three_quarter,sum | gaussian | sigma 20 | three_quarter,0.99960740111734014,0.99962803688147384,0
+8,13,sum | gaussian | sigma 10 | three_quarter,sum | uniform,0.99877937051911314,0.9989493374285936,0
+8,14,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 5 | surface,0.97426876869458767,0.98709759111890971,0
+8,15,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 5 | quarter,0.98176914304212726,0.99117314540891022,0
+8,16,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 5 | midpoint,0.99168898133958228,0.99639692152427539,0
+8,17,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 5 | three_quarter,0.99645841579949912,0.99964314743223648,0
+8,18,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 10 | surface,0.97994171796149909,0.99034664357986102,0
+8,19,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 10 | quarter,0.98674913261992503,0.99350600276013101,0
+8,20,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 10 | midpoint,0.99438894288755353,0.9978100975491937,0
+8,21,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 10 | three_quarter,0.9967094972983932,1,1
+8,22,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | surface,0.99046028081505888,0.9952497592134304,0
+8,23,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | quarter,0.99342728001184344,0.99710617674752167,0
+8,24,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | midpoint,0.99547788035266438,0.99868784338263172,0
+8,25,sum | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | three_quarter,0.99643900162882615,0.99962803688147384,0
+8,26,sum | gaussian | sigma 10 | three_quarter,mean | uniform,0.99568042758683328,0.9989493374285936,0
+9,10,sum | gaussian | sigma 20 | surface,sum | gaussian | sigma 20 | quarter,0.99951437431893853,0.99972430664007372,0
+9,11,sum | gaussian | sigma 20 | surface,sum | gaussian | sigma 20 | midpoint,0.9980082127513874,0.99876019998422971,0
+9,12,sum | gaussian | sigma 20 | surface,sum | gaussian | sigma 20 | three_quarter,0.99573773896314954,0.99710706049195452,0
+9,13,sum | gaussian | sigma 20 | surface,sum | uniform,0.99746410992832801,0.99839687816654588,0
+9,14,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 5 | surface,0.99148954453435845,0.99693289758808112,0
+9,15,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 5 | quarter,0.99505231522410786,0.99893760184757252,0
+9,16,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 5 | midpoint,0.99652196173838492,0.99966725948284219,0
+9,17,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 5 | three_quarter,0.98790173945410731,0.99402240234456185,0
+9,18,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 10 | surface,0.99446171476918921,0.99886847647220733,0
+9,19,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 10 | quarter,0.99667056364068274,0.99979477510812798,0
+9,20,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 10 | midpoint,0.99589746183774042,0.99938236284290249,0
+9,21,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 10 | three_quarter,0.98942067580189585,0.9952497592134304,0
+9,22,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | surface,0.9969677447214752,1,1
+9,23,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | quarter,0.99633078475550707,0.99972430664007372,0
+9,24,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | midpoint,0.99462249152236659,0.99876019998422971,0
+9,25,sum | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | three_quarter,0.99211838561990273,0.99710706049195452,0
+9,26,sum | gaussian | sigma 20 | surface,mean | uniform,0.99394649973896965,0.99839687816654588,0
+10,11,sum | gaussian | sigma 20 | quarter,sum | gaussian | sigma 20 | midpoint,0.99948446742406238,0.99964080437565783,0
+10,12,sum | gaussian | sigma 20 | quarter,sum | gaussian | sigma 20 | three_quarter,0.99810328864105158,0.99855393718340957,0
+10,13,sum | gaussian | sigma 20 | quarter,sum | uniform,0.99917490548953913,0.99941677296857689,0
+10,14,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 5 | surface,0.98812642494044256,0.99535880496212492,0
+10,15,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 5 | quarter,0.99279274464149636,0.99796783862794758,0
+10,16,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 5 | midpoint,0.99649060335115303,0.99972202880570848,0
+10,17,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 5 | three_quarter,0.99132641608208238,0.99596793289166241,0
+10,18,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 10 | surface,0.99182042636863177,0.99760684270278521,0
+10,19,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 10 | quarter,0.99531186122733351,0.99914446909942489,0
+10,20,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 10 | midpoint,0.99681396904467956,0.99989828022051652,0
+10,21,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 10 | three_quarter,0.99259884972414292,0.99710617674752167,0
+10,22,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | surface,0.99655017600847839,0.99972430664007361,0
+10,23,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | quarter,0.99689994986949571,1,1
+10,24,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | midpoint,0.99619618218677086,0.99964080437565783,0
+10,25,sum | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | three_quarter,0.99459282019291462,0.99855393718340957,0
+10,26,sum | gaussian | sigma 20 | quarter,mean | uniform,0.99575858812518625,0.99941677296857689,0
+11,12,sum | gaussian | sigma 20 | midpoint,sum | gaussian | sigma 20 | three_quarter,0.99956094072966994,0.99962327008716134,0
+11,13,sum | gaussian | sigma 20 | midpoint,sum | uniform,0.99994706294392455,0.99996250337996517,0
+11,14,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 5 | surface,0.98383381559993621,0.99309640707717872,0
+11,15,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 5 | quarter,0.9895275330875708,0.99628237955814969,0
+11,16,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 5 | midpoint,0.9954412966768833,0.99909392580595857,0
+11,17,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 5 | three_quarter,0.99392862186226405,0.99765376962615482,0
+11,18,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 10 | surface,0.98820359385617873,0.99563592459086248,0
+11,19,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 10 | quarter,0.99293556027675933,0.99777957855963162,0
+11,20,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 10 | midpoint,0.99674505712302186,0.99979850717345142,0
+11,21,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 10 | three_quarter,0.99493820621398843,0.99868784338263172,0
+11,22,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 20 | surface,0.99513007326043512,0.99876019998422971,0
+11,23,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 20 | quarter,0.9964877290676043,0.99964080437565772,0
+11,24,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 20 | midpoint,0.99683062029821023,0.99999999999999978,1
+11,25,sum | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99618226194227955,0.99962327008716134,0
+11,26,sum | gaussian | sigma 20 | midpoint,mean | uniform,0.99665405472300783,0.99996250337996517,0
+12,13,sum | gaussian | sigma 20 | three_quarter,sum | uniform,0.99975078281954421,0.99978623188268745,0
+12,14,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 5 | surface,0.97914235138907946,0.99026728425146593,0
+12,15,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 5 | quarter,0.98569855852397714,0.99396451508795269,0
+12,16,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 5 | midpoint,0.99359368188786479,0.99774532582684794,0
+12,17,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 5 | three_quarter,0.99549565011051477,0.99871800748632344,0
+12,18,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 10 | surface,0.98409283846922824,0.99307015138233856,0
+12,19,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 10 | quarter,0.9899006811058334,0.99575275931144158,0
+12,20,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 10 | midpoint,0.99578523046875433,0.99895495913133947,0
+12,21,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 10 | three_quarter,0.99624117171267812,0.99962803688147384,0
+12,22,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 20 | surface,0.99295941365716989,0.99710706049195463,0
+12,23,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 20 | quarter,0.99522286661387627,0.99855393718340957,0
+12,24,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 20 | midpoint,0.99652365285604183,0.99962327008716134,0
+12,25,sum | gaussian | sigma 20 | three_quarter,mean | gaussian | sigma 20 | three_quarter,0.99676655351963317,1,1
+12,26,sum | gaussian | sigma 20 | three_quarter,mean | uniform,0.99659443940960513,0.99978623188268745,0
+13,14,sum | uniform,mean | gaussian | sigma 5 | surface,0.98289850296098247,0.992612314578318,0
+13,15,sum | uniform,mean | gaussian | sigma 5 | quarter,0.98858687872913786,0.9957848096666817,0
+13,16,sum | uniform,mean | gaussian | sigma 5 | midpoint,0.99487392167248156,0.99871345082588847,0
+13,17,sum | uniform,mean | gaussian | sigma 5 | three_quarter,0.99434899374387375,0.99788090861851586,0
+13,18,sum | uniform,mean | gaussian | sigma 10 | surface,0.98727672767126351,0.99510536382159775,0
+13,19,sum | uniform,mean | gaussian | sigma 10 | quarter,0.99219163869389659,0.99731589740773618,0
+13,20,sum | uniform,mean | gaussian | sigma 10 | midpoint,0.99652085439406268,0.9995911718861854,0
+13,21,sum | uniform,mean | gaussian | sigma 10 | three_quarter,0.99536507589564838,0.99894933742859371,0
+13,22,sum | uniform,mean | gaussian | sigma 20 | surface,0.99467312187827139,0.99839687816654576,0
+13,23,sum | uniform,mean | gaussian | sigma 20 | quarter,0.99627219950060408,0.99941677296857678,0
+13,24,sum | uniform,mean | gaussian | sigma 20 | midpoint,0.99687785137095986,0.99996250337996506,0
+13,25,sum | uniform,mean | gaussian | sigma 20 | three_quarter,0.99647704858033437,0.99978623188268745,0
+13,26,sum | uniform,mean | uniform,0.99680945898428552,1,1
+14,15,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | quarter,0.99799391779252034,0.99831712662894356,0
+14,16,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | midpoint,0.99127478496863175,0.99511496605579908,0
+14,17,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 5 | three_quarter,0.97331099146338085,0.98503736248912632,0
+14,18,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | surface,0.9990702397140836,0.99919659010946382,0
+14,19,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | quarter,0.99627131871383423,0.99768842243596068,0
+14,20,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | midpoint,0.9884813023433856,0.99412431719231187,0
+14,21,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 10 | three_quarter,0.97606230618572465,0.9870975911189096,0
+14,22,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | surface,0.99395015580363244,0.99693289758808112,0
+14,23,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | quarter,0.99045195760494265,0.99535880496212481,0
+14,24,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | midpoint,0.98597907169189658,0.99309640707717883,0
+14,25,mean | gaussian | sigma 5 | surface,mean | gaussian | sigma 20 | three_quarter,0.98107816501898182,0.99026728425146593,0
+14,26,mean | gaussian | sigma 5 | surface,mean | uniform,0.98492203625128505,0.99261231457831811,0
+15,16,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | midpoint,0.99650589736165329,0.99792810077074445,0
+15,17,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 5 | three_quarter,0.98140450117427913,0.98910895244060448,0
+15,18,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | surface,0.99964087282862291,0.9995864043787972,0
+15,19,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | quarter,0.99928417537471426,0.99960197895855318,0
+15,20,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | midpoint,0.99413822551253161,0.99722939630333052,0
+15,21,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 10 | three_quarter,0.98367157384370563,0.99117314540891011,0
+15,22,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | surface,0.99759231218169908,0.99893760184757263,0
+15,23,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | quarter,0.99520856122880863,0.99796783862794769,0
+15,24,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | midpoint,0.99177128120800506,0.99628237955814969,0
+15,25,mean | gaussian | sigma 5 | quarter,mean | gaussian | sigma 20 | three_quarter,0.9877380250815766,0.9939645150879528,0
+15,26,mean | gaussian | sigma 5 | quarter,mean | uniform,0.99070773454775274,0.9957848096666817,0
+16,17,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 5 | three_quarter,0.99293318467223812,0.99561505713477949,0
+16,18,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | surface,0.99543411938897908,0.99769889063954653,0
+16,19,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | quarter,0.99873526333476192,0.99923137448573351,0
+16,20,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | midpoint,0.99932289455650614,0.99973312502332101,0
+16,21,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 10 | three_quarter,0.99398611003214277,0.99639692152427539,0
+16,22,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | surface,0.99933410253202837,0.99966725948284219,0
+16,23,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | quarter,0.999213465186226,0.9997220288057086,0
+16,24,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | midpoint,0.99802406046853109,0.99909392580595846,0
+16,25,mean | gaussian | sigma 5 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99599939845950103,0.99774532582684805,0
+16,26,mean | gaussian | sigma 5 | midpoint,mean | uniform,0.99733991126005928,0.99871345082588836,0
+17,18,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | surface,0.97966181304205469,0.98866220290085738,0
+17,19,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | quarter,0.98713522806566234,0.99202108242623122,0
+17,20,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | midpoint,0.99601429159379706,0.99688301980973337,0
+17,21,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 10 | three_quarter,0.99974516560695259,0.99964314743223637,0
+17,22,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | surface,0.99143744812124401,0.99402240234456185,0
+17,23,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | quarter,0.99484779806873735,0.99596793289166241,0
+17,24,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | midpoint,0.99738338473009769,0.99765376962615471,0
+17,25,mean | gaussian | sigma 5 | three_quarter,mean | gaussian | sigma 20 | three_quarter,0.99883729922454234,0.99871800748632356,0
+17,26,mean | gaussian | sigma 5 | three_quarter,mean | uniform,0.99770915935809157,0.99788090861851586,0
+18,19,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | quarter,0.99887240245554021,0.99945994049835973,0
+18,20,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | midpoint,0.99294032440073965,0.99673006960214405,0
+18,21,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 10 | three_quarter,0.98193390022892246,0.99034664357986091,0
+18,22,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | surface,0.9970996286284376,0.99886847647220744,0
+18,23,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | quarter,0.99433115047257425,0.99760684270278521,0
+18,24,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | midpoint,0.99054001366483024,0.99563592459086248,0
+18,25,mean | gaussian | sigma 10 | surface,mean | gaussian | sigma 20 | three_quarter,0.98622377043129072,0.99307015138233856,0
+18,26,mean | gaussian | sigma 10 | surface,mean | uniform,0.98949137229645623,0.99510536382159764,0
+19,20,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | midpoint,0.99724001120356898,0.99864694194993064,0
+19,21,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 10 | three_quarter,0.98891104798590534,0.99350600276013112,0
+19,22,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | surface,0.99942037805930939,0.99979477510812798,0
+19,23,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | quarter,0.99795350355778611,0.99914446909942489,0
+19,24,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | midpoint,0.99541865514054606,0.99777957855963162,0
+19,25,mean | gaussian | sigma 10 | quarter,mean | gaussian | sigma 20 | three_quarter,0.99219009446973683,0.99575275931144158,0
+19,26,mean | gaussian | sigma 10 | quarter,mean | uniform,0.99455548777854319,0.99731589740773618,0
+20,21,mean | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 10 | three_quarter,0.99702525110213691,0.9978100975491937,0
+20,22,mean | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | surface,0.99897708878224001,0.99938236284290249,0
+20,23,mean | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | quarter,0.9998294593886633,0.99989828022051641,0
+20,24,mean | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | midpoint,0.9996418333271232,0.99979850717345142,0
+20,25,mean | gaussian | sigma 10 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99852101509262992,0.99895495913133958,0
+20,26,mean | gaussian | sigma 10 | midpoint,mean | uniform,0.9993084555867795,0.99959117188618529,0
+21,22,mean | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | surface,0.99297254749608677,0.9952497592134304,0
+21,23,mean | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | quarter,0.99613689926044846,0.99710617674752167,0
+21,24,mean | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | midpoint,0.99840811658172579,0.99868784338263172,0
+21,25,mean | gaussian | sigma 10 | three_quarter,mean | gaussian | sigma 20 | three_quarter,0.99959451346876682,0.99962803688147384,0
+21,26,mean | gaussian | sigma 10 | three_quarter,mean | uniform,0.99874085839180271,0.9989493374285936,0
+22,23,mean | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | quarter,0.9994965892299984,0.99972430664007372,0
+22,24,mean | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | midpoint,0.99793730082470911,0.99876019998422971,0
+22,25,mean | gaussian | sigma 20 | surface,mean | gaussian | sigma 20 | three_quarter,0.99558825779151361,0.99710706049195452,0
+22,26,mean | gaussian | sigma 20 | surface,mean | uniform,0.99736752120477834,0.99839687816654588,0
+23,24,mean | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | midpoint,0.9994665268594547,0.99964080437565783,0
+23,25,mean | gaussian | sigma 20 | quarter,mean | gaussian | sigma 20 | three_quarter,0.99803765870718442,0.99855393718340957,0
+23,26,mean | gaussian | sigma 20 | quarter,mean | uniform,0.99914282554513811,0.99941677296857689,0
+24,25,mean | gaussian | sigma 20 | midpoint,mean | gaussian | sigma 20 | three_quarter,0.99954577333487116,0.99962327008716134,0
+24,26,mean | gaussian | sigma 20 | midpoint,mean | uniform,0.99994454392705279,0.99996250337996517,0
+25,26,mean | gaussian | sigma 20 | three_quarter,mean | uniform,0.9997434749474311,0.99978623188268745,0

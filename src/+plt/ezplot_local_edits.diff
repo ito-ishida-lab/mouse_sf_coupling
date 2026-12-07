@@ -1,0 +1,88 @@
+diff --git a/+plt/bars.m b/+plt/bars.m
+index ba9e053..f3ca882 100644
+--- a/+plt/bars.m
++++ b/+plt/bars.m
+@@ -165,11 +165,11 @@ if ops.showIdv
+             xOffset = calculateViolinOffsets(gdata, ops.barWidth);
+             gxPos = xPos(i) + xOffset;
+             scatter(gxPos, gdata, ...
+-                ops.dotSize, getGroupColor(ops.dotColor, i), 'filled', ...
++                ops.dotSize, getGroupColor(ops.dotColor, i), ...
+                 'Linewidth', 1, 'MarkerFaceAlpha', ops.dotAlpha)
+         else
+             scatter(xPos(i)*ones(pNum,1), gdata, ...
+-                ops.dotSize, getGroupColor(ops.dotColor, i), 'filled', ...
++                ops.dotSize, getGroupColor(ops.dotColor, i), ...
+                 'Linewidth', 1, 'MarkerFaceAlpha', ops.dotAlpha)
+         end
+     end
+diff --git a/+plt/imsc.m b/+plt/imsc.m
+index 04f156d..d666fcd 100644
+--- a/+plt/imsc.m
++++ b/+plt/imsc.m
+@@ -63,7 +63,7 @@ imDisplay = im;
+ if isnan(ops.bgValue) && isempty(ops.bgColor)
+     cm = ops.cm; % add background color to colormap
+     % display the image
+-    imH = imagesc(imDisplay);
++    imH = imagesc(imDisplay,colorlimit);
+     set(imH, 'AlphaData', ~bg + bg * ops.bgAlpha);
+     axis image off;
+     colormap(cm);
+@@ -111,7 +111,7 @@ end
+ 
+ cb = colorbar;
+ cb.FontSize = 14;
+-cb.TickLabels = round(linspace(colorlimit(1),colorlimit(2),length(cb.Ticks)),2);
++%cb.TickLabels = round(linspace(colorlimit(1),colorlimit(2),length(cb.Ticks)),2);
+ 
+ if nargout >= 1; fH = gcf; end
+ 
+diff --git a/+plt/lines.m b/+plt/lines.m
+index e9a9ad0..928354b 100644
+--- a/+plt/lines.m
++++ b/+plt/lines.m
+@@ -43,6 +43,8 @@ arguments
+     args.EBCapSize {mustBeNumeric} = 5;
+     args.areaAlpha {mustBeNumeric} = 0.5;
+     args.areaColor {mustBeColor} = [0.7, 0.7, 0.7];
++    args.marker {mustBeMember(args.marker, {'o', 's', 'd', '^', 'v', '<', '>', 'none'})} = 'none';
++    args.markerSize {mustBeNumeric} = 6;
+     
+ end
+ 
+@@ -101,10 +103,10 @@ if size(y,2) > 1
+                 case 'idv'
+                     plot(x,y,'LineWidth',ops.EBLineWidth,'Color',[.8,.8,.8])
+                 case 'none'
+-                    % do nothing    
++                    % do nothing
+             end
+             
+-            plot(x,data_mean,'LineWidth',ops.lineWidth,'Color',ops.lineColor)
++            plot(x,data_mean,'LineWidth',ops.lineWidth,'Color',ops.lineColor,'Marker',ops.marker,'MarkerSize',ops.markerSize);
+             
+         case 'shade'
+             % Type of error plot
+@@ -127,7 +129,7 @@ if size(y,2) > 1
+             set(patch, 'edgecolor', 'none');
+             set(patch, 'FaceAlpha', ops.areaAlpha);
+             
+-            plot(x, data_mean,'color',ops.lineColor,'LineWidth',ops.lineWidth);
++            plot(x, data_mean,'color',ops.lineColor,'LineWidth',ops.lineWidth,'Marker',ops.marker,'MarkerSize',ops.markerSize);
+             hold off; box off
+             
+     end
+diff --git a/+plt/setAx.m b/+plt/setAx.m
+index 4ab1411..54f1798 100644
+--- a/+plt/setAx.m
++++ b/+plt/setAx.m
+@@ -63,7 +63,7 @@ function axops = setAx(axH, axOps)
+ 
+ % If no inputs, return default settings
+ if nargin == 0
+-    axOps = getDefaultAxOps();
++    axops = getDefaultAxOps();
+     return;
+ end
+ 

@@ -1,0 +1,38 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig2/fig2f_points.csv",
+  "hash": "sha256:efdd75820a5fef46d0d197228f6a5667d3a83c71cddbfcb6e842d1c37ffa4a3b",
+  "created": "2026-11-19T14:38:55+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_2.m",
+    "hash": "sha256:4f3bf427dfc008bbf720fa4b1a9fcb4c3842617b1e6a3975dcf5a9e9863edbd4",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/shared/sc_matrix.mat",
+      "hash": "sha256:90300056f0ce1557a483681de3dac3a343037210360c8ed1e4f918f29b869273"
+    },
+    {
+      "path": "data/final/shared/fc_matrix.mat",
+      "hash": "sha256:6a0d92c524fd52252b02ca354b8240a1a195e850c4c6e063e5996111732fe23b"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 2f: the 5,000 connections per target hemisphere plotted (randperm after rng(20260904,'twister'))",
+    "legend": {
+      "hemisphere": "target hemisphere",
+      "source": "row of the matrices",
+      "target": "column of the matrices",
+      "log10_sc": "log10 PD",
+      "fc_corrected": "group-mean FC, corrected signal",
+      "eud_mm": "Euclidean distance between the pixels"
+    }
+  }
+}

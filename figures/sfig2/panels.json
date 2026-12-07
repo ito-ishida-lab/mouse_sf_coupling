@@ -1,0 +1,83 @@
+{
+  "figure": "sfig2",
+  "script": "scripts/results/make_sfig_2.m",
+  "about": "The PNGs of this folder are the figure's panels as published, drawn by the script, with x and y axis labels on the plotted panels. run_figures writes a redraw to figures/rebuilt/sfig2 and check_figures compares the two. panel follows the section comments of the script (%% B: ...); needs lists the files the panel is drawn from that this repository does not hold (the Zenodo files, fetch_data; for Fig. S7c a file only the pipeline makes).",
+  "png": [
+    {
+      "file": "imsc-example_fc_cux_pixel_ind_1139.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1139, Cux2 line"
+    },
+    {
+      "file": "imsc-example_fc_cux_pixel_ind_1735.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1735, Cux2 line"
+    },
+    {
+      "file": "imsc-example_fc_cux_pixel_ind_1927.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1927, Cux2 line"
+    },
+    {
+      "file": "imsc-example_fc_cux_pixel_ind_2792.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 2792, Cux2 line"
+    },
+    {
+      "file": "imsc-example_fc_cux_pixel_ind_486.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 486, Cux2 line"
+    },
+    {
+      "file": "imsc-example_fc_rbp_pixel_ind_1139.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1139, Rbp4 line"
+    },
+    {
+      "file": "imsc-example_fc_rbp_pixel_ind_1735.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1735, Rbp4 line"
+    },
+    {
+      "file": "imsc-example_fc_rbp_pixel_ind_1927.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 1927, Rbp4 line"
+    },
+    {
+      "file": "imsc-example_fc_rbp_pixel_ind_2792.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 2792, Rbp4 line"
+    },
+    {
+      "file": "imsc-example_fc_rbp_pixel_ind_486.png",
+      "panel": "a",
+      "description": "Example FC map of seed pixel 486, Rbp4 line"
+    },
+    {
+      "file": "mat-fcmat_df_cux.png",
+      "panel": "b",
+      "description": "FC matrix, Cux2 line",
+      "needs": [
+        "data/final/sfig2/sfig2b_fc_matrices.mat"
+      ]
+    },
+    {
+      "file": "mat-fcmat_df_rbp.png",
+      "panel": "b",
+      "description": "FC matrix, Rbp4 line",
+      "needs": [
+        "data/final/sfig2/sfig2b_fc_matrices.mat"
+      ]
+    },
+    {
+      "file": "scatter-acfc_scatter_cux.png",
+      "panel": "c",
+      "description": "FC of the Cux2 line against SC"
+    },
+    {
+      "file": "scatter-acfc_scatter_rbp.png",
+      "panel": "c",
+      "description": "FC of the Rbp4 line against SC"
+    }
+  ]
+}

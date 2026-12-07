@@ -1,0 +1,38 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig6/sfig6a_spatial_null.csv",
+  "hash": "sha256:6c86b56751a1918616fae2f988f30b67fb83b0a342e54fd44c82a65856e2b50f",
+  "created": "2026-11-16T18:22:12+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_6.m",
+    "hash": "sha256:4060f04bae4601bbc3517b32eae4f141e6923f87c9cc277f693a49a7dc9bef21",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/gradient_maps_rs.mat",
+      "hash": "sha256:5360fa3c92efc79a1a3ee58152fdc6f2460385cf5dddafd03b785977b075d620",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_sc.mat",
+      "hash": "sha256:667e23d67222fae3031608b833724e3f2708816a6c7698abd357723945867271",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Spatial null of Fig. S6a: Pearson r of each SC gradient with 20,000 Moran surrogates of the FC gradient of the same rank (5,420 pixels, basis of both hemispheres, seed 1234)",
+    "legend": {
+      "null_r_gradient1": "surrogate r, Gradient 1; spatial p = (1 + #{|null r| >= |r|}) / 20,001",
+      "null_r_gradient2": "the same, Gradient 2",
+      "null_r_gradient3": "the same, Gradient 3"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Files of the Zenodo record, downloaded by fetch_data (data/zenodo_files.csv)
+data/final/shared/sc_matrix.mat
+data/final/shared/fc_matrix.mat
+data/final/sfig2/sfig2b_fc_matrices.mat
+data/final/sfig4/sfig4e_fc.mat
+*.part
+# Manual downloads of those files; fetch_data moves them into data/final
+data/zenodo/*
+!data/zenodo/PUT_ZENODO_FILES_HERE.md
+# Made only by the pipeline (export_sfig_7.m, 255 MB); not shipped, Fig. S7c is not redrawn
+data/final/sfig7/sfig7c_features.mat
+# BrainSpace, cloned by hand to rerun the pipeline (external/README.md)
+external/BrainSpace/
+# Inputs of the pipeline that are not in this repository (data/sources.csv)
+data/raw/
+data/ambca/
+data/ambca_knox/
+data/sessions/
+data/interim/
+# Outputs: the redrawn panels (run_figures) and the pipeline's own
+figures/rebuilt/*
+!figures/rebuilt/README.md
+outputs/
+run/
+.snakemake/
+# Local settings
+configs/paths_local.json

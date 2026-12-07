@@ -1,0 +1,46 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig4/fig4ag_values.csv",
+  "hash": "sha256:c068bbc914da2ab98e79c846a71d1a3bcd4d2f24a11bcf60089ee35f7e9ecf87",
+  "created": "2026-11-16T18:28:47+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_4.m",
+    "hash": "sha256:070313661db5295d21b85e5ee0f6f23469b672daf925c0561ee12cbbe093012a",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/coupling_phenotype_reproduction.mat",
+      "hash": "sha256:b20cb7465183a39807a227bf10da1294e67373a1a03a0585f66c0e1ebf10d35d",
+      "made_by": "scripts/process/cal_coupling_phenotype_inputs.m"
+    },
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+      "made_by": "scripts/process/export_connectivity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 4a-g: S-F coupling and seven cortical properties of the 26 areas (NaN: no value for the area)",
+    "legend": {
+      "area_index": "row of the areas in cortex_areas.mat; the scatter colours each by its area_color",
+      "acronym": "area (Allen CCFv3; VISrl's values in atlases on the older names are PTLp's)",
+      "harris_module": "module of Harris et al. (2019)",
+      "sf_coupling": "mean S-F coupling of the area's pixels, both hemispheres (1 - target_dist_area)",
+      "t1t2": "a: T1w/T2w ratio (Fulcher et al., 2019)",
+      "oligodendrocyte_density": "b: oligodendrocytes per mm3 (Ero et al., 2018)",
+      "ei_neuron_ratio": "c: excitatory / inhibitory neuron density (Ero et al., 2018)",
+      "psd95_intensity": "d: PSD95 intensity (Zhu et al., 2018)",
+      "sap102_density": "e: SAP102 puncta density (Zhu et al., 2018)",
+      "hierarchy_cc_iterated": "f: hierarchy score, cortico-cortical, iterated (Harris et al., 2019)",
+      "gene_pc1": "g: PC1 of the brain-expressed genes (Fulcher et al., 2019)"
+    }
+  }
+}

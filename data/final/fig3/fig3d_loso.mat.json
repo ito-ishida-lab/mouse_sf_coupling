@@ -1,0 +1,37 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig3/fig3d_loso.mat",
+  "hash": "sha256:1aa9e18cc4b1e7de625b469ce771474de67880e9895044b7fb9431aa1051c8cf",
+  "created": "2026-11-24T14:36:34+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_3.m",
+    "hash": "sha256:c9b7fcab37888c642a5023766ede0a1886bd7be6ac7408778d57e497614d04bf",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/local_coupling_loso.mat",
+      "hash": "sha256:03baae986e3e9092a8bca7ce7068c32d61307f74ced4e4cc91400d384e2acb2d",
+      "made_by": "scripts/process/cal_local_coupling_loso.m"
+    },
+    {
+      "path": "data/final/shared/cortex_areas.mat",
+      "hash": "sha256:3cc2e63b25ea539fe5cbcde34e93766dfee90da56599c54bc066b57a0bc1ff6b",
+      "made_by": "scripts/process/export_connectivity.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 3d: S-F coupling maps of held-out mouse M13 (the user's choice; LOSO r rank 3 of 14) and of the other 13 mice's averaged FC (since 2026-11-24; before, the all-14 group map and the mean of the 14 held-out maps)",
+    "legend": {
+      "heldout_mouse": "the held-out mouse drawn",
+      "r_example": "Pearson r of the two maps, M13's LOSO r in fig3e_map_agreement.csv",
+      "map_other13": "coupling map of the 13 training mice's averaged FC, on M13's pairs (114 x 114), colour range 0.4-1",
+      "map_heldout": "coupling map of M13",
+      "coupling_other13": "the 5,420 target pixels of map_other13 (the scatter's x)",
+      "coupling_heldout": "of M13's map (y); the scatter's range is 0-1 as c's, so the 81 pixels below 0 are not drawn",
+      "target_area": "area (1-26) of each target pixel; the scatter colours each by area_color of cortex_areas.mat"
+    }
+  }
+}

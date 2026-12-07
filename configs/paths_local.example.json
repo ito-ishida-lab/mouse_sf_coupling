@@ -1,0 +1,12 @@
+{
+  "_about": "To rerun the pipeline with inputs kept elsewhere: copy this file to configs/paths_local.json (ignored by git), set the roots to your folders (data/sources.csv says what goes in each), then run Snakemake with --config paths=configs/paths_local.json, or set the environment variable SFC_PATHS=configs/paths_local.json before starting MATLAB. Roots and files not given here come from configs/paths.json.",
+  "extends": "configs/paths.json",
+  "roots": {
+    "raw": "/path/to/inputs/raw",
+    "knox": "/path/to/inputs/ambca_knox",
+    "ambca": "/path/to/inputs/ambca",
+    "sessions": "/path/to/sessions/IMC-20240624-DA",
+    "layer_sessions": "/path/to/sessions/IMC-20250220-DA",
+    "movement_sessions": "/path/to/sessions/IMC-20240710-DA"
+  }
+}

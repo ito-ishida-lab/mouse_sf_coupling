@@ -1,0 +1,44 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig4/fig4h_genes.csv",
+  "hash": "sha256:8bf8668bf1c997701206dba8401ecaee811b9f708b6754043e507c6189dfa035",
+  "created": "2026-11-16T18:28:51+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_4.m",
+    "hash": "sha256:070313661db5295d21b85e5ee0f6f23469b672daf925c0561ee12cbbe093012a",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/raw/PCAResults_bayesian_brainExpressed_scaledSigmoid_benCombo.mat",
+      "hash": "sha256:d594ab6d1ad2415d4cac4648b70c628cd7651f61b00318be354c1bd806424702"
+    },
+    {
+      "path": "data/interim/coupling_phenotype_reproduction.mat",
+      "hash": "sha256:b20cb7465183a39807a227bf10da1294e67373a1a03a0585f66c0e1ebf10d35d",
+      "made_by": "scripts/process/cal_coupling_phenotype_inputs.m"
+    },
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 4h: association of each of the 1055 genes with S-F coupling over the 23 areas in the gene atlas",
+    "legend": {
+      "symbol": "gene symbol",
+      "name": "gene name",
+      "entrez_id": "Entrez ID",
+      "n": "areas where the gene has a value (23 areas in the gene atlas)",
+      "r": "Spearman r with S-F coupling over those n areas (a missing gene value is left out, not set to 0)",
+      "r2": "ordinary R2 (squared Pearson r) of the linear fit on the same n areas",
+      "r2_adjusted": "adjusted R2 of the same fit (sfc.rsquared), signed; the volcano's x is sign(r) * |r2_adjusted|, as published",
+      "p": "uncorrected p of r, t approximation with n - 2 degrees of freedom (as published); the volcano's y is -log10(p)",
+      "q": "Benjamini-Hochberg q across the genes",
+      "fdr": "q < 0.05 (red in the volcano)"
+    }
+  }
+}

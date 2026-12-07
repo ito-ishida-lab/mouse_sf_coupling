@@ -1,0 +1,34 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig7/sfig7b_coupling_r2.csv",
+  "hash": "sha256:850fbd8cf7c8fe0f433d1cb2df1411f05abd5cfc87b2d89bcc0fe5cffc2d95e8",
+  "created": "2026-11-18T14:52:30+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_7.m",
+    "hash": "sha256:a83f21b903028291804abc19d9b6990a80eb4875525daace7162fbc9442e515f",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/interim/cortex_index.mat",
+      "hash": "sha256:db2ace0881e3c096cb3aa7298aefc93b6c3cac84e40550b0bf7eae18952af518",
+      "made_by": "scripts/process/make_cortex_parcellation.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S7b: rank-based coupling against S-F R2 for the 5,420 target pixels",
+    "legend": {
+      "pixel": "linear index (ipind, then cpind)",
+      "area_index": "area (1-26), the colour of each point",
+      "sf_coupling": "x",
+      "sf_r2": "y"
+    }
+  }
+}

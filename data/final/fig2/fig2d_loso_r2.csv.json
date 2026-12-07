@@ -1,0 +1,28 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig2/fig2d_loso_r2.csv",
+  "hash": "sha256:99c9b74be799ead0635b8342821574b2d2cb647c8e08ed58815de3e163e85250",
+  "created": "2026-11-19T14:38:54+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_2.m",
+    "hash": "sha256:4f3bf427dfc008bbf720fa4b1a9fcb4c3842617b1e6a3975dcf5a9e9863edbd4",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_cv_forward.mat",
+      "hash": "sha256:8b5a8ae6faed39469ce472958d098d79cf6ba51856e61fd4e4cb9ccc4bb7e7db",
+      "made_by": "scripts/process/cal_sc_fc_cv_forward.m"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 2d until 2026-11-19 (kept for the notebooks): leave-one-mouse-out R2 of FC = a + b*log10(SC), trained on the mean FC of 13 mice; each mouse's FC map z-scored over its finite connections",
+    "legend": {
+      "mouse": "held-out mouse",
+      "r2_raw": "1 - SSE/SST (signed) on the held-out mouse's z-scored FC, raw signal",
+      "r2_corrected": "the same for the corrected signal"
+    }
+  }
+}

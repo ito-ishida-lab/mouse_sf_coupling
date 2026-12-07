@@ -1,0 +1,39 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig6/sfig6d_individual_r2.csv",
+  "hash": "sha256:3bd08d1f61c514ddce536af0e56956983e58ad69bef243a856f796ed93b6c9dd",
+  "created": "2026-11-16T18:21:37+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_6.m",
+    "hash": "sha256:4060f04bae4601bbc3517b32eae4f141e6923f87c9cc277f693a49a7dc9bef21",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/sc_fc_dist_rs.mat",
+      "hash": "sha256:78dbef5557dbaa878756443265cde49d890a8226871a0b883462ea532b38abb6",
+      "made_by": "scripts/process/calc_sc_fc_distance.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_sc.mat",
+      "hash": "sha256:667e23d67222fae3031608b833724e3f2708816a6c7698abd357723945867271",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "configs/local_coupling_subjects.csv",
+      "hash": "sha256:69513ccd803484735e2ed434bc8fb260b7de1b89e3e43f1b5c0c97e64edc7da8"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S6d: each mouse's adjusted R2 of the linear fit of its S-F distance (1 - coupling) on SC Gradients 1 and 2",
+    "legend": {
+      "mouse": "mouse",
+      "r2_sc_gradient1": "over the pixels where the mouse's map has a value (bars and points, left)",
+      "r2_sc_gradient2": "the same, SC Gradient 2 (right)",
+      "r2_sc_gradient1_nan_as_zero": "the old script's value: missing pixels set to 0",
+      "r2_sc_gradient2_nan_as_zero": "the same, SC Gradient 2"
+    }
+  }
+}

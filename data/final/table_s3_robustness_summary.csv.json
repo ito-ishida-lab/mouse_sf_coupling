@@ -1,0 +1,45 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/table_s3_robustness_summary.csv",
+  "hash": "sha256:bef420c57d852631dd26eeae54bf73930829a8898748517d9966b058bbb52d23",
+  "created": "2026-11-16T18:33:42+09:00",
+  "producer": {
+    "script": "scripts/process/export_table_s3.m",
+    "hash": "sha256:09d389502dd6953afb60bc87ce0f0385676c88b1174506a38a5a7cee03939961",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/final/coupling_phenotype_spatial_nulls.csv",
+      "hash": "sha256:b431d8c9def98da0d6733cfb0fda23bf0486772225ca5c1420be1dbf469456c7",
+      "made_by": "scripts/process/cal_coupling_phenotype_nulls.m"
+    },
+    {
+      "path": "data/final/coupling_phenotype_omission_sensitivity.csv",
+      "hash": "sha256:d462fa6d8b224525d9ab49f5687f822d43cdcde422ef9e880e09b67fe24dfb80",
+      "made_by": "scripts/process/cal_coupling_phenotype_omission.m"
+    },
+    {
+      "path": "data/final/morans_i.csv",
+      "hash": "sha256:1a544fb3c1f288c01081f164ddf37ab018edd9d82761d9ab17743da599f7bda0",
+      "made_by": "scripts/process/cal_morans_i.m"
+    }
+  ],
+  "semantic": {
+    "is": "Table S3: robustness of the Fig. 4a-g associations, one row per panel, unrounded",
+    "legend": {
+      "panel": "Fig. 4 panel (a-g)",
+      "phenotype": "cortical property, as labelled in the supplement",
+      "n": "areas in the correlation",
+      "r": "Spearman r of S-F coupling (bilateral) and the property (r_bilateral of the spatial-null table)",
+      "loro_r_min": "smallest r when one area is left out (Spearman rows of the omission table)",
+      "loro_r_max": "largest r when one area is left out",
+      "p_uncorrected": "uncorrected p of r (p_uncorrected_published)",
+      "fdr_q": "Benjamini-Hochberg q over the seven uncorrected p",
+      "morans_i": "Moran's I of the property on ranks over the panel's areas (morans_i.csv, area level)",
+      "p_spatial": "spatial p from the bilateral Moran null (p_moran_bilateral of the spatial-null table)"
+    }
+  }
+}

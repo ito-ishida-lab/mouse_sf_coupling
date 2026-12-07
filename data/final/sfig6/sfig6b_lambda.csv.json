@@ -1,0 +1,37 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig6/sfig6b_lambda.csv",
+  "hash": "sha256:c550b5d7473f6235a9d29bd6a28b80824cd4b2d38552915a165fadb78da9d6ca",
+  "created": "2026-11-16T18:21:28+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_6.m",
+    "hash": "sha256:4060f04bae4601bbc3517b32eae4f141e6923f87c9cc277f693a49a7dc9bef21",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/gradient_maps_rs.mat",
+      "hash": "sha256:5360fa3c92efc79a1a3ee58152fdc6f2460385cf5dddafd03b785977b075d620",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "data/interim/gradient_maps_sc.mat",
+      "hash": "sha256:667e23d67222fae3031608b833724e3f2708816a6c7698abd357723945867271",
+      "made_by": "scripts/process/make_grads.m"
+    },
+    {
+      "path": "configs/local_coupling_subjects.csv",
+      "hash": "sha256:69513ccd803484735e2ed434bc8fb260b7de1b89e3e43f1b5c0c97e64edc7da8"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S6b: variance explained (BrainSpace lambda, percent) by each of the top 20 gradients: the SC, and each mouse's FC (drawn as mean +/- SD)",
+    "legend": {
+      "component": "gradient",
+      "sc": "SC gradients (blue)",
+      "fc_M": "FC gradients of one mouse (columns fc_<mouse>; orange, mean +/- SD)"
+    }
+  }
+}

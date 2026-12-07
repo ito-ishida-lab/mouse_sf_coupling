@@ -1,0 +1,27 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/sfig4/sfig4b_face_movement.mat",
+  "hash": "sha256:2d7b1046a1162f363ef426508a92dff0ed3e2f7de6104daf828b0331053e5769",
+  "created": "2026-11-16T18:27:43+09:00",
+  "producer": {
+    "script": "scripts/process/export_sfig_4.m",
+    "hash": "sha256:c410711fd1ce92b6efaaef28406a719a8c37f2a6f1cd4cc5242baae29b38c0d6",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "M45-20231012-T002.mat",
+      "hash": "sha256:798620ced95ae85bc6f95267d683dfc42231ec835a3f5564439dc66d6d32ce8c",
+      "note": "not shared"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. S4b: orofacial movement of the example session (M45-20231012-T002): z-scored distance of each pair of the 12 tracked landmarks, and the pupil diameter",
+    "legend": {
+      "pdd": "12,000 frames x 66 landmark pairs; landmarks smoothed (30 frames), points with likelihood <= 0.5 filled (makima), then z-scored per pair; drawn as a raster, 0-3",
+      "pupil_diameter": "smoothed pupil diameter (pixels), drawn in red as 78 * (1 - diameter / max)"
+    }
+  }
+}

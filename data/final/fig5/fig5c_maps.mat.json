@@ -1,0 +1,32 @@
+{
+  "kind": "artifact-manifest",
+  "schema_version": 1,
+  "artifact": "data/final/fig5/fig5c_maps.mat",
+  "hash": "sha256:14976ebcc94767e86ce7077c1c9c87d841426d4b8ba05fe64a021dbb23b9a051",
+  "created": "2026-11-20T22:59:44+09:00",
+  "producer": {
+    "script": "scripts/process/export_fig_5.m",
+    "hash": "sha256:d77bc0284a21c677c2d61d367826f4b2b3fbe421fb31f7b86ab8ede9e3bf7a19",
+    "matlab": "MATLAB 9.14.0.2891782 (R2023a) Update 8",
+    "script_rewritten": "the published script differs from the script as run (the hash above) in comments, in the text of manuscript cross-references and in library paths (external/), not in what it computes"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/celltype_maps.mat",
+      "hash": "sha256:d9bb3364e4d1b22eaea31d2e7fd396a63ee737cad699f6c17669a108bee1133b",
+      "made_by": "scripts/process/cal_celltype_maps.m"
+    },
+    {
+      "path": ".env/ccf_streamline/topview_100.mat",
+      "hash": "sha256:974554dbb38b41064c2a50a27e7b99bb78b612af0daf54e90b9015f434bd9392"
+    }
+  ],
+  "semantic": {
+    "is": "Fig. 5c: nine example cell-type density maps (Zhuang, column sums of cell fractions, smoothed and z-scored), as drawn",
+    "legend": {
+      "maps": "114 x 114 x 9, in the drawn frame: the map mirrored onto the imaged side plus its left-right flip (NaN as 0), area edges and off-cortex NaN; colour range -1 to 3",
+      "label": "cell type of each map (rows of three: classes, subclasses, neurotransmitters)",
+      "level": "class, subclass or neurotransmitter"
+    }
+  }
+}
