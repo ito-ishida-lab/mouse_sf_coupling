@@ -11,6 +11,9 @@ P = sfc.paths();
 load(P.scmat, 'scMat')
 load(P.fcmat, 'fcMat_df')
 %% linear fitting r2
+% The population-averaged FC of the article (the mean over each mouse's two
+% sessions, then over the 14 mice) equals this mean over the 28 sessions:
+% they are two per mouse, with the same values missing in both.
 fcMat = mean(fcMat_df,3,'omitnan');
 clear fcMat_df
 

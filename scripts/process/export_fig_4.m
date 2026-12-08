@@ -48,6 +48,9 @@ D = load(fDist,'target_dist_area');
 A = load(fA,'area_name');
 in = E.in;
 assert(isequal(in.areaName(:),string(A.area_name(:))),'areas are not in cortex_areas.mat order');
+% The regional S-F coupling of the article is the mean coupling of the
+% area's pixels in both hemispheres. target_dist_area is their mean S-F
+% distance (calc_sc_fc_distance.m), and 1 minus it is the same mean.
 sf_coupling = 1 - double(D.target_dist_area(:));   % as the published make_fig_4.m
 assert(max(abs(sf_coupling-in.coupling.bilateral))<=1e-12,'coupling differs from coupling_phenotype_reproduction.mat');
 panels = string({in.panels.panel})';

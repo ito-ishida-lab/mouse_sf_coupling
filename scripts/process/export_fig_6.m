@@ -80,6 +80,8 @@ sfc.write_manifest(fb,'producer',me,'inputs',made({fG;fA},["scripts/process/make
 D = load(fDist,'target_dist','targetDistance','r2_target');
 I = load(fIdx,'ipind','target_mask');
 assert(isequal(double(I.ipind(:)),pixel(1:nIP)),'cortex_index.mat and cortex_areas.mat differ');
+% the S-F coupling of the article (the Spearman r of SC and FC; see
+% calc_sc_fc_distance.m) of the 2,712 right-hemisphere target pixels
 coupling = 1 - double(D.target_dist(1:nIP))';
 g = G.gvectfc(1:nIP,1:2);
 c = table(pixel(1:nIP),area(1:nIP),num17(coupling),num17(g(:,1)),num17(g(:,2)), ...

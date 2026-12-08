@@ -7,6 +7,19 @@
 % r2_source, r2_target copied from sf_r2_rs.mat (rule sf_r2).
 % The layer part moved to calc_sc_fc_distance_layers.m, the forced-running
 % part to calc_sc_fc_distance_fr.m (2026-11-08).
+%
+% How this relates to the Methods of the article: the article defines the
+% S-F coupling of a target pixel as the Spearman r of its SC and FC columns.
+% This script keeps the route of an earlier version of the analysis, the
+% Spearman r of the FC and the FC predicted from log10(SC) by one linear fit
+% over all pixel pairs (pdist2 "spearman" is 1 - that r). The two are equal:
+% the prediction a + b*log10(SC) has b > 0 (b = 0.1035 for the group FC), so
+% it increases with SC and ranks the sources of each column as SC does, and
+% the Spearman r depends on the ranks only. docs/core_analysis.md computes
+% the map directly as the Spearman r of SC and FC; it equals 1 - target_dist
+% to about 1e-15. The regional coupling of the article, the mean coupling of
+% an area's pixels, is 1 - target_dist_area, as the mean of 1 - d is 1 minus
+% the mean of d.
 
 P = sfc.paths();
 
@@ -15,6 +28,9 @@ load(P.fcmat, 'fcMat_df')
 load(P.scmat, 'scMat')
 load(P.cortex_index,'areaMap','cpind','ipind')
 %%
+% The population-averaged FC of the article (the mean over each mouse's two
+% sessions, then over the 14 mice) equals this mean over the 28 sessions:
+% they are two per mouse, with the same values missing in both.
 fcMat = nanmean(fcMat_df,3);
 mdl = fitlm(log10(scMat(:)),fcMat(:));
 fcMat_pd = predict(mdl,log10(scMat(:)));

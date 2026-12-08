@@ -58,6 +58,9 @@ clear S sc
 
 %% group-mean FC matrices
 F = load(fcmat,'fcMat_df');
+% The population-averaged FC of the article (the mean over each mouse's two
+% sessions, then over the 14 mice) equals this mean over the 28 sessions:
+% they are two per mouse, with the same values missing in both.
 fc_corrected = mean(F.fcMat_df,3,'omitnan');
 n_sessions = size(F.fcMat_df,3);
 clear F

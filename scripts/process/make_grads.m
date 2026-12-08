@@ -20,7 +20,11 @@ load(P.fcmat, 'fcMat_df')
 load(P.cortex_index,'areaMap','cpind','ipind')
 %%
 gm = GradientMaps('kernel','na','approach','pca','n_components',3);
+% The population-averaged FC of the article (the mean over each mouse's two
+% sessions, then over the 14 mice) equals this mean over the 28 sessions:
+% they are two per mouse, with the same values missing in both.
 fcMat = nanmean(fcMat_df,3);
+% one row per target pixel (5,420), its FC with the 2,712 sources
 gm_rs = gm.fit(fcMat');
 gmaps = gm_rs.gradients{1};
 im = zeros(114,114,3);
